@@ -424,11 +424,10 @@ footer .privacy{margin-top:.4rem;font-size:.8rem}
 @media (max-width:40rem){.lanes li{grid-template-columns:1fr}}
 
 /* ===== life timeline (camel band) ===== */
-.band--camel{--bg:#ac8054;--fg:#1e2026;--soft:#1e2026;--rule:rgba(30,32,38,.3);--accent:#1e2026;--big:#1e2026}
+.life{--big:var(--fg)}
 .life .lede{max-width:46rem;margin:0 0 1.5rem;font-size:1.15rem}
 .life .archive{max-width:none;margin-top:0}
 .life .lanes-wrap{--span:25}
-.life .lane-name small{color:var(--fg);opacity:.86}
 .life .lanes li{padding:.3rem 0}
 .bar--t{background:repeating-linear-gradient(135deg,var(--big) 0 2px,transparent 2px 5px);box-shadow:inset 0 0 0 1.5px var(--big)}
 .bar--d{background:transparent;box-shadow:inset 0 0 0 2px var(--big)}
@@ -441,3 +440,10 @@ footer .privacy{margin-top:.4rem;font-size:.8rem}
 .life .t-h{margin-top:0}
 .life .archive summary{border-top-color:var(--rule)}
 @media (max-width:40rem){.life .lanes-wrap{--lab:0rem}}
+
+/* click hint on every archive disclosure */
+.archive summary{flex-wrap:wrap;row-gap:.2rem}
+.archive summary::after{order:1;margin-left:auto;content:"Click to expand";content:"Click to expand" / "";font-family:var(--sans);font-size:.8rem;font-weight:600;color:var(--accent);text-transform:none;letter-spacing:0}
+.archive[open] summary::after{content:"Click to collapse";content:"Click to collapse" / ""}
+.archive summary small{order:2;margin-left:1rem}
+@media (max-width:40rem){.archive summary small{order:3;flex-basis:100%;margin-left:1.55rem}.archive summary::after{margin-left:auto}}
