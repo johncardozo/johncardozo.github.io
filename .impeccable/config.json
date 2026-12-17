@@ -1,0 +1,32 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "design-system-font",
+        "value": "serif\",georgia,serif",
+        "createdAt": "2026-12-17T15:52:34.102Z",
+        "reason": "false positive: 404.html's stack is Noto Serif (declared in DESIGN.md) with Georgia/serif as fallbacks; Claude triaged, not user-confirmed"
+      },
+      {
+        "rule": "cream-palette",
+        "value": "*",
+        "files": [
+          "404.html"
+        ],
+        "createdAt": "2026-12-17T16:13:40.529Z",
+        "reason": "sanctioned exception: 404 ground is Soft Ivory #F9F0EC, the light ground of the RBI palette the user told me to apply ('Apply the RBI palette'); replaces the earlier ignore that cited the retired cream palette"
+      },
+      {
+        "rule": "low-contrast",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-17T17:09:18.621Z",
+        "reason": "false positive: monogram tiles (UST, LIE, PB, INN) use var(--fg) on a tint of the accent; measured 10.7:1 light, 11.2:1 dark (deep band), 6.2:1 on cocoa. Detector reads #000 on the dark-theme tint. Claude triaged, not user-confirmed"
+      }
+    ]
+  }
+}

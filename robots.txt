@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://johncardozo.github.io/sitemap.xml

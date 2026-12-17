@@ -1,275 +1,642 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <title>CardCoding</title>
-    <link
-      rel="stylesheet"
-      href="https://unpkg.com/tailwindcss/dist/tailwind.min.css"
-    />
-    <link
-      href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:400,400i,700"
-      rel="stylesheet"
-    />
-  </head>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>John Cardozo — Senior Software Engineer · Bogotá, Colombia</title>
+  <meta name="description" content="Senior software engineer in Bogotá building with React, Next.js, TypeScript and AI since 1996. Uses Claude Code and agents daily; former program director.">
+  <meta name="author" content="John Cardozo">
+  <link rel="canonical" href="https://johncardozo.github.io/">
+  <meta name="theme-color" content="#1e2026">
 
-  <body
-    class="text-gray-700 bg-white"
-    style="font-family: 'Source Sans Pro', sans-serif"
-  >
-    <!--Nav-->
-    <nav>
-      <div
-        class="container mx-auto px-6 py-2 flex justify-between items-center"
-      >
-        <a class="font-bold text-2xl lg:text-4xl" href="#"> CardCoding Test </a>
-        <div class="block lg:hidden">
-          <button
-            class="flex items-center px-3 py-2 border rounded text-gray-500 border-gray-600 hover:text-gray-800 hover:border-teal-500 appearance-none focus:outline-none"
-          >
-            <svg
-              class="fill-current h-3 w-3"
-              viewBox="0 0 20 20"
-              xmlns="http://www.w3.org/2000/svg"
-            >
-              <title>Menu</title>
-              <path d="M0 3h20v2H0V3zm0 6h20v2H0V9zm0 6h20v2H0v-2z" />
-            </svg>
-          </button>
-        </div>
-        <div class="hidden lg:block">
-          <ul class="inline-flex">
-            <li>
-              <a class="px-4 font-bold" href="/">Home</a>
-            </li>
-            <li>
-              <a class="px-4 hover:text-gray-800" href="#">Acerca</a>
-            </li>
-            <li>
-              <a class="px-4 hover:text-gray-800" href="#">Contacto</a>
-            </li>
-          </ul>
-        </div>
-      </div>
-    </nav>
-    <!--Hero-->
-    <div
-      class="py-20"
-      style="background: linear-gradient(90deg, #667eea 0%, #764ba2 100%)"
-    >
-      <div class="container mx-auto px-6">
-        <h2 class="text-4xl font-bold mb-2 text-white">
-          Desarrollo de Software
-        </h2>
-        <h3 class="text-2xl mb-8 text-gray-200">Javascript, Python, AWS</h3>
-        <button
-          class="bg-white font-bold rounded-full py-4 px-8 shadow-lg uppercase tracking-wider"
-        >
-          Ver mas
+  <meta property="og:type" content="profile">
+  <meta property="og:site_name" content="John Cardozo">
+  <meta property="og:title" content="John Cardozo — Senior Software Engineer">
+  <meta property="og:description" content="Senior software engineer and educator. Building software since 1996, working daily with AI tools and agents, and teaching the people who build it next.">
+  <meta property="og:url" content="https://johncardozo.github.io/">
+  <meta property="og:image" content="https://johncardozo.github.io/assets/img/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="John Cardozo, senior software engineer: headline, short intro and portrait">
+  <meta property="profile:first_name" content="John">
+  <meta property="profile:last_name" content="Cardozo">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="John Cardozo — Senior Software Engineer">
+  <meta name="twitter:description" content="Senior software engineer and educator. Building software since 1996, working daily with AI tools, and teaching.">
+  <meta name="twitter:image" content="https://johncardozo.github.io/assets/img/og.jpg">
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/noto-serif-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/cinzel-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+
+  <script>
+    // Apply the saved theme before first paint (no flash).
+    try { var t = localStorage.getItem("theme"); if (t) document.documentElement.setAttribute("data-theme", t); } catch (e) {}
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "John Cardozo",
+    "url": "https://johncardozo.github.io/",
+    "image": "https://johncardozo.github.io/assets/img/og.jpg",
+    "jobTitle": "Senior Software Engineer",
+    "description": "Senior software engineer and educator working in software since 1996, with experience in software development, architecture, AI-assisted engineering and higher education.",
+    "email": "mailto:johncardozo@gmail.com",
+    "address": { "@type": "PostalAddress", "addressLocality": "Bogotá", "addressCountry": "CO" },
+    "worksFor": { "@type": "Organization", "name": "EPAM Systems" },
+    "alumniOf": [
+      { "@type": "CollegeOrUniversity", "name": "Universidad de Los Andes" },
+      { "@type": "CollegeOrUniversity", "name": "Fundación Universitaria San Martín" }
+    ],
+    "knowsAbout": ["Front-end development", "React", "Vue.js", "Next.js", "TypeScript", "GraphQL", "Software architecture", "AI-assisted software engineering", "Claude Code", "AI agents", "Model Context Protocol", "AWS", "Software engineering education"],
+    "knowsLanguage": ["es", "en"],
+    "sameAs": [
+      "https://www.linkedin.com/in/johncardozo/",
+      "https://github.com/johncardozo",
+      "https://orcid.org/0000-0002-8096-9887",
+      "https://scholar.google.com/citations?user=i2v1zTAAAAAJ"
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="#top">John Cardozo</a>
+      <nav aria-label="Sections">
+        <ul>
+          <li><a href="#impact">Impact</a></li>
+          <li><a href="#ai">AI</a></li>
+          <li><a href="#career">Career</a></li>
+          <li><a href="#education">Education &amp; skills</a></li>
+          <li><a href="#teaching">Teaching</a></li>
+          <li><a href="#timeline">Timeline</a></li>
+          <li><a href="#certifications">Certifications</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <a class="pill" href="mailto:johncardozo@gmail.com">Email me</a>
+        <button class="theme-toggle" type="button">
+          <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+          <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+          <span class="sr label">Dark mode</span>
         </button>
       </div>
     </div>
-    <!-- Features -->
-    <section class="container mx-auto px-6 p-10">
-      <h2 class="text-4xl font-bold text-center text-gray-800 mb-8">
-        Lenguajes y Plataformas
-      </h2>
-      <div class="flex items-center flex-wrap mb-20">
-        <div class="w-full md:w-1/2">
-          <h4 class="text-3xl text-gray-800 font-bold mb-3">
-            Desarrollo de Aplicaciones Web
-          </h4>
-          <p class="text-gray-600 mb-8">
-            Python, Javascript, Django, Nodejs, Expressjs, Vuejs, HTML, CSS,
-            Tailwindcss, Git
-          </p>
+  </header>
+
+  <main id="main">
+    <section class="band band--paper hero" id="top">
+      <div class="wrap">
+        <div>
+          <h1><span class="sr">John Cardozo: </span>Senior software engineer. Front end to cloud. <span>AI-assisted by default.</span></h1>
+          <p class="intro"><span data-years-since="1996">30</span> years building software: front-end by trade, with back-end and cloud work behind it. Claude Code and AI agents are part of my daily practice, and I have directed engineering programs at three Colombian universities.</p>
+          <div class="hero-actions">
+            <a class="pill" href="mailto:johncardozo@gmail.com">Email me</a>
+            <a href="https://www.linkedin.com/in/johncardozo/" rel="me noopener">LinkedIn</a>
+            <a href="https://github.com/johncardozo" rel="me noopener">GitHub</a>
+          </div>
         </div>
-        <div class="w-full md:w-1/2">
-          <img src="assets/health.svg" alt="Monitoring" />
-        </div>
+        <figure class="portrait">
+          <div class="portrait-frame">
+            <img src="assets/img/portrait.webp" width="800" height="800" alt="John Cardozo, smiling, in a navy blazer and light blue shirt">
+          </div>
+          <figcaption><strong>John Cardozo</strong>Senior Full Stack Engineer<br>&amp; Software Architect<br>Technical Leader · AI &amp; Cloud<br>Mentor &amp; Educator<br>Bogotá, Colombia</figcaption>
+        </figure>
       </div>
-      <div class="flex items-center flex-wrap mb-20">
-        <div class="w-full md:w-1/2">
-          <img src="assets/report.svg" alt="Reporting" />
+    </section>
+
+    <section class="band band--cocoa" id="impact" aria-labelledby="h-impact">
+      <div class="wrap">
+        <h2 id="h-impact">The work in numbers</h2>
+
+        <div class="figures" role="tablist" aria-label="Open the evidence behind each number">
+          <button class="figure" role="tab" id="t-years" aria-controls="p-years" aria-selected="true" type="button">
+            <span class="num" data-years-since="1996" data-to="30" data-suffix="+">30+</span>
+            <span class="label">Years building software</span>
+            <span class="hint">From a university lab to GoodRx</span>
+          </button>
+          <button class="figure" role="tab" id="t-students" aria-controls="p-students" aria-selected="false" tabindex="-1" type="button">
+            <span class="num" data-to="300" data-suffix="+">300+</span>
+            <span class="label">Students taught</span>
+            <span class="hint">At Universidad Santo Tomás alone</span>
+          </button>
+          <button class="figure" role="tab" id="t-theses" aria-controls="p-theses" aria-selected="false" tabindex="-1" type="button">
+            <span class="num" data-to="10" data-suffix="+">10+</span>
+            <span class="label">Theses advised</span>
+            <span class="hint">Undergraduate and master’s</span>
+          </button>
+          <button class="figure" role="tab" id="t-tickets" aria-controls="p-tickets" aria-selected="false" tabindex="-1" type="button">
+            <span class="num" data-to="250" data-prefix="~">~250</span>
+            <span class="label">Tickets delivered</span>
+            <span class="hint">About 70 net-new features at MSC Cruises</span>
+          </button>
         </div>
-        <div class="w-full md:w-1/2 pl-10">
-          <h4 class="text-3xl text-gray-800 font-bold mb-3">
-            Computación en la Nube
-          </h4>
-          <p class="text-gray-600 mb-8">
-            Amazon Web Services (AWS). Computación, bases de datos,
-            almacenamiento, redes, seguridad.
-          </p>
+
+        <div class="evidence" role="tabpanel" id="p-years" tabindex="0" aria-labelledby="t-years">
+          <h3>A career that runs from a university lab to the core team at GoodRx.</h3>
+          <div>
+            <ul>
+              <li><span class="when">1996 – 2005</span>From instructor, developer and webmaster to head of the engineering R&amp;D lab at Fundación Universitaria San Martín, building its academic platform in Delphi.</li>
+              <li><span class="when">2006 – 2011</span>Enterprise .NET for DHL, Aranda Software and PB Informática, then the portals of Publicaciones Semana.</li>
+              <li><span class="when">2013 – 2015</span>Architecture for Colombian government systems, then SENA’s nationwide apprentice platform.</li>
+              <li><span class="when">2015 – 2019</span>Director of software engineering, then of the whole ICT School, at two universities.</li>
+              <li><span class="when">2019 – 2022</span>Full-time professor and researcher in telecommunications engineering.</li>
+              <li><span class="when">2022 – today</span>Senior front-end engineer at EPAM: MSC Cruises, then GoodRx.</li>
+            </ul>
+            <p class="more"><a href="#career">Read the full career</a></p>
+          </div>
         </div>
-      </div>
-      <div class="flex items-center flex-wrap mb-20">
-        <div class="w-full md:w-1/2">
-          <h4 class="text-3xl text-gray-800 font-bold mb-3">
-            Gerencia de Proyectos
-          </h4>
-          <p class="text-gray-600 mb-8">Scrum</p>
+
+        <div class="evidence" role="tabpanel" id="p-students" tabindex="0" aria-labelledby="t-students">
+          <h3>More than 300 students at Santo Tomás alone, and courses at other institutions since 1999.</h3>
+          <div>
+            <ul>
+              <li><span class="when">2019 – 2022</span>Universidad Santo Tomás, where the 300+ students were taught: cloud solutions architecture, applied programming, Python and AWS.</li>
+              <li><span class="when">2020 – 2022</span>Taught agile methodologies and Scrum in the Master in Project Direction and Management, Santo Tomás.</li>
+              <li><span class="when">2022 – 2023</span>Taught the Full Stack diplomas at CESA: JavaScript, React, Node.js, Angular, React Native, AWS.</li>
+              <li><span class="when">2023</span>Taught the front-end diploma at Universidad Distrital (Atenea): HTML, CSS, Sass, TypeScript, React, Angular, Storybook.</li>
+              <li><span class="when">2020</span>Taught advanced software development techniques in the Master’s in Systems Engineering, Politécnico Grancolombiano.</li>
+              <li><span class="when">2007 – 2009</span>Taught programming, databases, software engineering and mobile development at Universidad de La Sabana.</li>
+              <li><span class="when">1999 – 2011</span>Taught programming, object-oriented programming, databases and enterprise architecture at Fundación Universitaria San Martín.</li>
+            </ul>
+          </div>
         </div>
-        <div class="w-full md:w-1/2">
-          <img src="assets/sync.svg" alt="Syncing" />
+
+        <div class="evidence" role="tabpanel" id="p-theses" tabindex="0" aria-labelledby="t-theses">
+          <h3>Students guided from architecture to deployment, and the research behind it.</h3>
+          <div>
+            <ul>
+              <li>Advised more than ten undergraduate and master’s software theses.</li>
+              <li>Technical lead on two of them, with hands-on code in React, Next.js and GraphQL.</li>
+              <li>Architected a bike-share and parking system with IoT locks, built with a student team: Next.js and React, AWS Lambda and DynamoDB, a GraphQL API.</li>
+              <li>Built the faculty’s internal information systems, and coordinated internships with local technology companies.</li>
+            </ul>
+            <p class="more"><a href="https://orcid.org/0000-0002-8096-9887" rel="me noopener">ORCID</a><a href="https://scholar.google.com/citations?user=i2v1zTAAAAAJ" rel="me noopener">Google Scholar</a><a href="https://scienti.minciencias.gov.co/cvlac/visualizador/generarCurriculoCv.do?cod_rh=0001450469" rel="me noopener">CvLAC</a></p>
+          </div>
+        </div>
+
+        <div class="evidence" role="tabpanel" id="p-tickets" tabindex="0" aria-labelledby="t-tickets">
+          <h3>Nearly four years of steady delivery on a high-traffic booking platform.</h3>
+          <div>
+            <ul>
+              <li>About 250 tickets on the msccruises.com B2C platform (Sitecore CMS and Vue.js), roughly 70 of them net-new features.</li>
+              <li>A reusable component library in Storybook, so teams could build and test in isolation.</li>
+              <li>React and Next.js components in TypeScript against the backend team’s GraphQL API.</li>
+              <li>Architectural improvements proposed with business analysts and client stakeholders.</li>
+            </ul>
+            <p class="more"><a href="#career">Read the full role</a></p>
+          </div>
         </div>
       </div>
     </section>
-    <!-- Testimonials -->
-    <section class="bg-gray-100">
-      <div class="container mx-auto px-6 py-20">
-        <h2 class="text-4xl font-bold text-center text-gray-800 mb-8">
-          Experiencia
-        </h2>
-        <div class="flex flex-wrap">
-          <div class="w-full md:w-1/3 px-2 mb-4">
-            <div class="bg-white rounded shadow py-2">
-              <p class="text-gray-800 text-base px-6 mb-5">
-                Monitoring and tracking my health vitals anywhere I go and on
-                any platform I use has never been easier.
-              </p>
-              <p class="text-gray-500 text-xs md:text-sm px-6">USTA</p>
-            </div>
+
+    <section class="band band--paper" id="ai" aria-labelledby="h-ai">
+      <div class="wrap">
+        <h2 id="h-ai">Engineering with AI</h2>
+        <p class="lead">AI is not a side experiment for me. Claude is part of how I plan, build, review and ship software every working day, on the production platforms I work on at MSC Cruises and GoodRx.</p>
+        <ul class="practice">
+          <li><span class="when">Claude Code</span><div><strong>Agentic coding in daily production work.</strong><p>Implementation, refactoring, debugging and code review, with Claude Code working inside real repositories alongside me.</p></div></li>
+          <li><span class="when">Claude Design</span><div><strong>Faster design exploration.</strong><p>Using Claude Design to explore and iterate on interface ideas before they become components.</p></div></li>
+          <li><span class="when">Across the SDLC</span><div><strong>AI at every stage of delivery.</strong><p>From turning requirements into backlog items, through planning, implementation and testing, to documentation and review.</p></div></li>
+          <li><span class="when">Agents and MCP</span><div><strong>Agents and Model Context Protocol.</strong><p>Working with agents and MCP integrations so that AI tools can reach the context and systems a real engineering task depends on.</p></div></li>
+        </ul>
+        <p class="more"><a href="#certifications">See the AI certifications</a></p>
+      </div>
+    </section>
+
+    <section class="band band--deep" id="career" aria-labelledby="h-career">
+      <div class="wrap">
+        <h2 id="h-career">Career</h2>
+
+        <article class="entry">
+          <div class="when">Sep 2026 –<br>Present</div>
+          <div>
+            <div class="head"><img class="org-logo" src="assets/orgs/epam.webp" width="160" height="160" alt="" loading="lazy"><div><h3>Senior Software Engineer</h3><p class="org"><span class="client"><img src="assets/orgs/goodrx.webp" width="160" height="160" alt="" loading="lazy">GoodRx</span> <span>· via EPAM Systems</span></p></div></div>
+            <ul>
+              <li>Front-end engineer on GoodRx’s core team, working with the discovery team on Next.js.</li>
+            </ul>
           </div>
-          <div class="w-full md:w-1/3 px-2 mb-4">
-            <div class="bg-white rounded shadow py-2">
-              <p class="text-gray-800 text-base px-6 mb-5">
-                As an Athlete, this is the perfect product for me. I wear my
-                Smart Health Monitoring Wristwatch everywhere i go, even in the
-                bathroom since it's waterproof.
-              </p>
-              <p class="text-gray-500 text-xs md:text-sm px-6">Unisabana</p>
-            </div>
+        </article>
+
+        <article class="entry">
+          <div class="when">Oct 2022 –<br>Jul 2026</div>
+          <div>
+            <div class="head"><img class="org-logo" src="assets/orgs/epam.webp" width="160" height="160" alt="" loading="lazy"><div><h3>Senior Software Engineer</h3><p class="org"><span class="client"><img src="assets/orgs/msc.webp" width="160" height="160" alt="" loading="lazy">MSC Cruises</span> <span>· via EPAM Systems</span></p></div></div>
+            <ul>
+              <li>Delivered about 250 tickets, roughly 70 of them net-new features, on the msccruises.com B2C platform (Sitecore CMS and Vue.js): components, CMS integration and front-end architecture.</li>
+              <li>Built a reusable component library in Storybook, so teams could develop and test in isolation and extend the platform consistently.</li>
+              <li>Turned business requirements into backlog items and proposed architectural improvements, working directly with business analysts and client stakeholders.</li>
+              <li>Built React and Next.js components in TypeScript against the backend team’s GraphQL API, and pair-programmed with backend developers to resolve issues inside Sitecore.</li>
+            </ul>
+            <p class="tags">React · Vue.js · Next.js · TypeScript · GraphQL · Storybook · Sitecore · Sass · Tailwind · GitLab · Jira</p>
           </div>
-          <div class="w-full md:w-1/3 px-2 mb-4">
-            <div class="bg-white rounded shadow py-2">
-              <p class="text-gray-800 text-base px-6 mb-5">
-                I don't regret buying this wearble gadget. One of the best
-                gadgets I own!.
-              </p>
-              <p class="text-gray-500 text-xs md:text-sm px-6">USB</p>
-            </div>
+        </article>
+
+        <article class="entry">
+          <div class="when">Feb 2019 –<br>Jun 2022</div>
+          <div>
+            <div class="head"><span class="org-logo org-logo--mono" aria-hidden="true">UST</span><div><h3>Professor &amp; Researcher</h3><p class="org">Universidad Santo Tomás <span>· Telecommunications Engineering, Bogotá</span></p></div></div>
+            <ul>
+              <li>Taught Software Engineering and Cloud Computing to more than 300 students, with an industry-aligned, hands-on curriculum.</li>
+              <li>Architected and led a student team building a bike-share and parking system with IoT locks: Next.js and React on the front end, AWS Lambda and DynamoDB behind a GraphQL API.</li>
+              <li>Advised more than ten undergraduate and master’s theses, serving as technical lead on two of them.</li>
+              <li>Built the faculty’s internal information systems (React, GraphQL), and coordinated internships and partnerships with local technology companies.</li>
+            </ul>
           </div>
+        </article>
+
+        <article class="entry">
+          <div class="when">Oct 2017 –<br>Jan 2019</div>
+          <div>
+            <div class="head"><img class="org-logo" src="assets/orgs/poli.webp" width="160" height="160" alt="" loading="lazy"><div><h3>ICT School Director</h3><p class="org">Politécnico Grancolombiano <span>· Bogotá, Medellín and virtual campuses</span></p></div></div>
+            <ul>
+              <li>Led the School of ICT across three campuses: programs in Software, Systems and Telecommunications Engineering, Cybersecurity and Project Management, from technical specializations to a master’s degree.</li>
+              <li>Managed faculty and academic coordinators, and directed curriculum design aligned with software development, cloud and IT governance.</li>
+              <li>Built industry partnerships to improve graduate employability, and supported the adoption of remote-learning technology.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="entry">
+          <div class="when">Nov 2015 –<br>Oct 2017</div>
+          <div>
+            <div class="head"><img class="org-logo" src="assets/orgs/ucompensar.webp" width="160" height="160" alt="" loading="lazy"><div><h3>Software Engineering Program Director</h3><p class="org">UCompensar</p></div></div>
+            <ul>
+              <li>Modernized the curriculum around agile methods, software architecture, DevOps fundamentals and cloud-native concepts.</li>
+              <li>Introduced professional tooling (version control, collaboration and lifecycle tools) into the classroom.</li>
+              <li>Ran faculty hiring and evaluation, and led the national qualified-registration and accreditation process.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="entry">
+          <div class="when">Nov 2014 –<br>Dec 2015</div>
+          <div>
+            <div class="head"><img class="org-logo" src="assets/orgs/sena.webp" width="160" height="160" alt="" loading="lazy"><div><h3>Software Engineer</h3><p class="org">SENA <span>· Colombia’s National Training Service</span></p></div></div>
+            <ul>
+              <li>Designed and built modules of the Virtual Apprentice Management System (SGVA), a nationwide platform for thousands of users, in ASP.NET Web Forms and SQL Server.</li>
+              <li>Led the migration from Subversion to Git and introduced GitFlow, improving collaboration and release management.</li>
+            </ul>
+          </div>
+        </article>
+
+        <h3 class="sub">Earlier career</h3>
+        <ul class="earlier">
+          <li><span class="when">2013 – 2014</span><img class="org-logo" src="assets/orgs/lunel.webp" width="160" height="160" alt="" loading="lazy"><div><strong>Software Architect</strong>, <span class="role">Lunel IE</span><p>Architecture for DIMAR’s maritime system SITMAR, the Guaviare e-government portal and a contracting system for ESAP. ASP.NET MVC, SQL Server.</p></div></li>
+          <li><span class="when">2012 – 2013</span><img class="org-logo" src="assets/orgs/buenaventura.webp" width="160" height="160" alt="" loading="lazy"><div><strong>Research Coordinator &amp; Lecturer</strong>, <span class="role">Universidad San Buenaventura</span><p>Led engineering research projects and sat on the Faculty Committee.</p></div></li>
+          <li><span class="when">2011</span><span class="org-logo org-logo--mono" aria-hidden="true">PB</span><div><strong>Software Architect</strong>, <span class="role">PB Informática</span><p>Solution architecture for clients in Sweden and the Netherlands, leading multinational teams in .NET and WCF.</p></div></li>
+          <li><span class="when">2009 – 2011</span><img class="org-logo" src="assets/orgs/semana.webp" width="160" height="160" alt="" loading="lazy"><div><strong>Engineer</strong>, <span class="role">Publicaciones Semana</span><p>Architected the admin console and high-traffic portals for Semana.com, Dinero, Soho and Fucsia.</p></div></li>
+          <li><span class="when">2008 – 2009</span><img class="org-logo" src="assets/orgs/lunel.webp" width="160" height="160" alt="" loading="lazy"><div><strong>Project Leader</strong>, <span class="role">Lunel IE</span><p>Built the CertiSubastas platform for CertiCámara and the content manager and customer portal for ICETEX. ASP.NET, DotNetNuke, SQL Server.</p></div></li>
+          <li><span class="when">2006 – 2009</span><img class="org-logo" src="assets/orgs/dhl.webp" width="160" height="160" alt="" loading="lazy"><div><strong>Engineer</strong>, <span class="role">Innovasoft · DHL CAiA project</span><p>Integrated modules for DHL’s logistics applications, led an ISO quality project and trained DHL staff in the United States.</p></div></li>
+          <li><span class="when">2006</span><img class="org-logo" src="assets/orgs/aranda.webp" width="160" height="160" alt="" loading="lazy"><div><strong>Engineer</strong>, <span class="role">Aranda Software</span><p>Designed a client-server Print Manager and the company’s development framework (Delphi, ASP.NET).</p></div></li>
+          <li><span class="when">2001 – 2005</span><img class="org-logo" src="assets/orgs/san-martin.webp" width="160" height="160" alt="" loading="lazy"><div><strong>Head of R&amp;D Laboratory</strong>, <span class="role">Fundación Universitaria San Martín</span><p>Led the engineering faculty’s SIRIO lab and built its academic platform in Delphi: grades, surveys and financial integration. Also taught and advised theses.</p></div></li>
+          <li><span class="when">2001 – 2002</span><span class="org-logo org-logo--mono" aria-hidden="true">SX</span><div><strong>Engineer</strong>, <span class="role">Silex Integral Solutions</span><p>Requirements, design and delivery of client-server and web applications with database connections (Delphi, SQL Server, ASP).</p></div></li>
+          <li><span class="when">2000 – 2001</span><span class="org-logo org-logo--mono" aria-hidden="true">RS</span><div><strong>Webmaster</strong>, <span class="role">Red de Solidaridad Social</span><p>Built the network’s website for phase 1 of the government’s Connectivity Agenda, ranked 5th among 250 state entities.</p></div></li>
+          <li><span class="when">2000</span><span class="org-logo org-logo--mono" aria-hidden="true">BK</span><div><strong>Webmaster</strong>, <span class="role">Boink Inc.</span><p>Designed, built and supported the company website and automated its portal publishing.</p></div></li>
+        </ul>
+        <details class="archive">
+          <summary><span>The early years</span><small>1996 – 1999 · 4 roles</small></summary>
+          <ul class="earlier">
+          <li><span class="when">1999</span><img class="org-logo" src="assets/orgs/san-martin.webp" width="160" height="160" alt="" loading="lazy"><div><strong>Webmaster</strong>, <span class="role">Fundación Universitaria San Martín</span><p>Designed, built and maintained the university’s public portal.</p></div></li>
+          <li><span class="when">1998</span><span class="org-logo org-logo--mono" aria-hidden="true">OR</span><div><strong>Developer</strong>, <span class="role">Orion</span><p>Built the company’s invoicing, delivery notes, cheques and inventory application, and supported its servers and client machines.</p></div></li>
+          <li><span class="when">1996</span><span class="org-logo org-logo--mono" aria-hidden="true">DP</span><div><strong>Instructor</strong>, <span class="role">Digital Portfolio</span><p>Taught operating systems, office tools and intranet communication, and designed training material for clients such as Banco de la República, the Luis Ángel Arango Library, the Ministry of Finance and Almacenes Éxito.</p></div></li>
+          <li><span class="when">1996</span><span class="org-logo org-logo--mono" aria-hidden="true">MT</span><div><strong>Developer</strong>, <span class="role">Márquez y Trivín</span><p>Analysis and design of a collection management application for UNESCO.</p></div></li>
+          </ul>
+        </details>
+      </div>
+    </section>
+
+    <section class="band band--paper" id="education" aria-labelledby="h-edu">
+      <div class="wrap">
+        <h2 id="h-edu">Education &amp; skills</h2>
+        <div class="two-col">
+          <div>
+            <article class="edu">
+              <img class="org-logo" src="assets/orgs/andes.webp" width="160" height="160" alt="" loading="lazy">
+              <div>
+                <h3>M.Sc. in Systems and Computing Engineering</h3>
+                <p class="org">Universidad de Los Andes</p>
+                <span class="yr">2007</span>
+                <p>Research area: software construction. Thesis: <em>Client composition in a model-based architecture</em> (advisor: Jorge Villalobos).</p>
+              </div>
+            </article>
+            <article class="edu">
+              <img class="org-logo" src="assets/orgs/san-martin.webp" width="160" height="160" alt="" loading="lazy">
+              <div>
+                <h3>Systems Engineer</h3>
+                <p class="org">Fundación Universitaria San Martín</p>
+                <span class="yr">2000</span>
+                <p>Thesis: <em>Interface-Persistence Coordinator</em> (advisor: Rafael Barros).</p>
+              </div>
+            </article>
+            <article class="edu">
+              <img class="org-logo" src="assets/orgs/sabana.webp" width="160" height="160" alt="" loading="lazy">
+              <div>
+                <h3>Teaching Strategies and Techniques in Higher Education</h3>
+                <p class="org">Universidad de La Sabana</p>
+                <span class="yr">Diploma, 2008</span>
+              </div>
+            </article>
+            <article class="edu">
+              <img class="org-logo" src="assets/orgs/san-martin.webp" width="160" height="160" alt="" loading="lazy">
+              <div>
+                <h3>Pedagogical Formation and Curricular Design</h3>
+                <p class="org">Fundación Universitaria San Martín</p>
+                <span class="yr">Diploma, 2002</span>
+              </div>
+            </article>
+          </div>
+          <dl class="skills">
+            <dt>Front end</dt>
+            <dd>React, Vue, Next.js, Angular, TypeScript, JavaScript, HTML, CSS, Sass, Tailwind, Storybook, GraphQL, REST</dd>
+            <dt>Back end &amp; cloud</dt>
+            <dd>Node.js, Python and Django, .NET and C#, AWS (Lambda, DynamoDB), PostgreSQL, SQL Server, MySQL, MongoDB</dd>
+            <dt>Practice</dt>
+            <dd>Software architecture, agile and Scrum, Git and GitFlow, Jira, code review, mentoring</dd>
+            <dt>Languages</dt>
+            <dd>Spanish (native), English (professional working proficiency)</dd>
+          </dl>
         </div>
       </div>
     </section>
-    <!--Call to Action-->
-    <section style="background-color: #667eea">
-      <div class="container mx-auto px-6 text-center py-20">
-        <h2 class="mb-6 text-4xl font-bold text-center text-white">
-          Educación en Tecnología
-        </h2>
-        <h3 class="my-4 text-2xl text-white">
-          Desarrollo de software, computación en la nube
-        </h3>
-        <button
-          class="bg-white font-bold rounded-full mt-6 py-4 px-8 shadow-lg uppercase tracking-wider"
-        >
-          Ver más
-        </button>
+
+    <section class="band band--cocoa teaching" id="teaching" aria-labelledby="h-teach">
+      <div class="wrap">
+        <h2 id="h-teach">Teaching</h2>
+        <p class="lede">Teaching has run alongside engineering since my first job as an instructor in 1996: undergraduate programs, master’s courses, diplomas and AWS training. For three of those years I also led academic programs as director at UCompensar and the Politécnico Grancolombiano.</p>
+
+        <dl class="tfigs">
+          <div><dt>Institutions</dt><dd>11</dd></div>
+          <div><dt>Programs</dt><dd>18</dd></div>
+          <div><dt>Courses taught</dt><dd>120</dd></div>
+          <div><dt>Students, estimated</dt><dd>~2,400</dd></div>
+          <div><dt>Years teaching</dt><dd><span data-years-since="1996">30</span></dd></div>
+          <div><dt>Years as program director</dt><dd>3+</dd></div>
+        </dl>
+
+        <h3 class="t-h">What I taught</h3>
+        <p class="note" style="margin-top:0">Number of courses by topic.</p>
+        <ul class="topics">
+          <li><span class="t-name">Programming and object-oriented design<small>Programming I and II, data structures, .NET, Python, applied programming</small></span><span class="t-bar" aria-hidden="true"><span style="--p:100.0%"></span></span><span class="t-val">49<span class="sr"> courses</span></span></li>
+          <li><span class="t-name">Software engineering and architecture<small>Software engineering, enterprise architecture, systems analysis, telecom applications</small></span><span class="t-bar" aria-hidden="true"><span style="--p:32.7%"></span></span><span class="t-val">16<span class="sr"> courses</span></span></li>
+          <li><span class="t-name">Computing foundations and design<small>Introduction to engineering, computer science, human-machine interaction, creativity</small></span><span class="t-bar" aria-hidden="true"><span style="--p:30.6%"></span></span><span class="t-val">15<span class="sr"> courses</span></span></li>
+          <li><span class="t-name">Web and mobile<small>JavaScript, React, Angular, React Native, Node.js, mobile development</small></span><span class="t-bar" aria-hidden="true"><span style="--p:26.5%"></span></span><span class="t-val">13<span class="sr"> courses</span></span></li>
+          <li><span class="t-name">Cloud and AWS<small>AWS Cloud Foundations and Practitioner, cloud solutions architecture</small></span><span class="t-bar" aria-hidden="true"><span style="--p:26.5%"></span></span><span class="t-val">13<span class="sr"> courses</span></span></li>
+          <li><span class="t-name">Databases<small>Relational databases at La Sabana and San Martín</small></span><span class="t-bar" aria-hidden="true"><span style="--p:16.3%"></span></span><span class="t-val">8<span class="sr"> courses</span></span></li>
+          <li><span class="t-name">Agile and project management<small>Scrum and agile methods, project management</small></span><span class="t-bar" aria-hidden="true"><span style="--p:12.2%"></span></span><span class="t-val">6<span class="sr"> courses</span></span></li>
+        </ul>
+
+        <details class="archive">
+          <summary><span>All programs</span><small>18 programs · 120 courses</small></summary>
+          <div class="tbl-wrap">
+            <table class="progs">
+              <caption class="sr">Programs taught, by university, with semesters, subjects and number of courses</caption>
+              <thead><tr><th scope="col">University</th><th scope="col">Program</th><th scope="col">Semesters</th><th scope="col">Subjects</th><th scope="col">Courses</th></tr></thead>
+              <tbody>
+              <tr><td data-label="University"><span class="uni"><img class="org-logo" src="assets/orgs/distrital.webp" width="160" height="160" alt="" loading="lazy"><span>Universidad Distrital – Atenea</span></span></td><td data-label="Program"><strong>All to the U</strong></td><td data-label="Semesters">2023-1, 2023-2</td><td data-label="Subjects">Diploma Frontend Intermediate: HTML, CSS, SASS, JavaScript, TypeScript, Git, React, Angular, Storybook</td><td data-label="Courses" class="n">2</td></tr>
+              <tr><td data-label="University"><span class="uni"><img class="org-logo" src="assets/orgs/cesa.webp" width="160" height="160" alt="" loading="lazy"><span>CESA – National Federation of Coffee Growers</span></span></td><td data-label="Program"><strong>Full Stack II Diploma</strong></td><td data-label="Semesters">2023-2</td><td data-label="Subjects">Angular, React Native, AWS</td><td data-label="Courses" class="n">3</td></tr>
+              <tr><td data-label="University"><span class="uni"><img class="org-logo" src="assets/orgs/cesa.webp" width="160" height="160" alt="" loading="lazy"><span>CESA – National Federation of Coffee Growers</span></span></td><td data-label="Program"><strong>Full Stack I Diploma</strong></td><td data-label="Semesters">2022-2</td><td data-label="Subjects">JavaScript, React, Backend: Node.js, REST API</td><td data-label="Courses" class="n">4</td></tr>
+              <tr><td data-label="University"><span class="uni"><img class="org-logo" src="assets/orgs/santo-tomas-bogota.webp" width="160" height="160" alt="" loading="lazy"><span>Santo Tomás University – Atenea</span></span></td><td data-label="Program"><strong>AWS Cloud Foundations</strong></td><td data-label="Semesters">2022-1 to 2022-2</td><td data-label="Subjects">AWS Cloud Foundations</td><td data-label="Courses" class="n">4</td></tr>
+              <tr><td data-label="University"><span class="uni"><img class="org-logo" src="assets/orgs/santo-tomas-bucaramanga.webp" width="160" height="160" alt="" loading="lazy"><span>Santo Tomás University, Bucaramanga</span></span></td><td data-label="Program"><strong>Master in Project Direction and Management</strong></td><td data-label="Semesters">2020-1 to 2022-1</td><td data-label="Subjects">Agile methodologies and Scrum</td><td data-label="Courses" class="n">5</td></tr>
+              <tr><td data-label="University"><span class="uni"><img class="org-logo" src="assets/orgs/nacional.webp" width="160" height="160" alt="" loading="lazy"><span>National University of Colombia</span></span></td><td data-label="Program"><strong>Faculty of Engineering, IT</strong></td><td data-label="Semesters">2021-1</td><td data-label="Subjects">AWS Cloud Practitioner</td><td data-label="Courses" class="n">1</td></tr>
+              <tr><td data-label="University"><span class="uni"><img class="org-logo" src="assets/orgs/santo-tomas-bogota.webp" width="160" height="160" alt="" loading="lazy"><span>Santo Tomás University, Bogotá</span></span></td><td data-label="Program"><strong>Specialization in Network Management</strong></td><td data-label="Semesters">2019-1 to 2021-2</td><td data-label="Subjects">Python and AWS</td><td data-label="Courses" class="n">2</td></tr>
+              <tr><td data-label="University"><span class="uni"><img class="org-logo" src="assets/orgs/poli.webp" width="160" height="160" alt="" loading="lazy"><span>Politécnico Grancolombiano</span></span></td><td data-label="Program"><strong>Master’s in Systems Engineering</strong></td><td data-label="Semesters">2020-1</td><td data-label="Subjects">Advanced software development techniques</td><td data-label="Courses" class="n">2</td></tr>
+              <tr><td data-label="University"><span class="uni"><img class="org-logo" src="assets/orgs/santo-tomas-bogota.webp" width="160" height="160" alt="" loading="lazy"><span>Santo Tomás University, Bogotá</span></span></td><td data-label="Program"><strong>Faculty of Telecommunications Engineering</strong></td><td data-label="Semesters">2020-1</td><td data-label="Subjects">AWS Cloud Practitioner</td><td data-label="Courses" class="n">1</td></tr>
+              <tr><td data-label="University"><span class="uni"><img class="org-logo" src="assets/orgs/santo-tomas-bogota.webp" width="160" height="160" alt="" loading="lazy"><span>Santo Tomás University, Bogotá</span></span></td><td data-label="Program"><strong>Faculty of Telecommunications Engineering</strong></td><td data-label="Semesters">2019-1 to 2022-1</td><td data-label="Subjects">Cloud solutions architecture (5), software applications for telecommunications (5), applied programming (3)</td><td data-label="Courses" class="n">13</td></tr>
+              <tr><td data-label="University"><span class="uni"><img class="org-logo" src="assets/orgs/santo-tomas-bogota.webp" width="160" height="160" alt="" loading="lazy"><span>Santo Tomás University, Bogotá</span></span></td><td data-label="Program"><strong>Master’s in Telecommunications and ICT Regulation</strong></td><td data-label="Semesters">2018-1</td><td data-label="Subjects">Software construction</td><td data-label="Courses" class="n">1</td></tr>
+              <tr><td data-label="University"><span class="uni"><img class="org-logo" src="assets/orgs/santo-tomas-bogota.webp" width="160" height="160" alt="" loading="lazy"><span>Santo Tomás University, Bogotá</span></span></td><td data-label="Program"><strong>Master’s in Telecommunications and ICT Regulation</strong></td><td data-label="Semesters">2017-1</td><td data-label="Subjects">Python for telecommunications</td><td data-label="Courses" class="n">1</td></tr>
+              <tr><td data-label="University"><span class="uni"><img class="org-logo" src="assets/orgs/buenaventura.webp" width="160" height="160" alt="" loading="lazy"><span>San Buenaventura University</span></span></td><td data-label="Program"><strong>Faculty of Engineering</strong></td><td data-label="Semesters">2012-1 to 2013-2</td><td data-label="Subjects">Algorithms, systems analysis, object-oriented programming, web development, technology seminar</td><td data-label="Courses" class="n">5</td></tr>
+              <tr><td data-label="University"><span class="uni"><img class="org-logo" src="assets/orgs/sabana.webp" width="160" height="160" alt="" loading="lazy"><span>University of La Sabana</span></span></td><td data-label="Program"><strong>Faculty of Computer Engineering</strong></td><td data-label="Semesters">2007-1 to 2009-2</td><td data-label="Subjects">Introduction to programming (7), Programming I (6), Databases I (2), Databases II (3), Software engineering I (5), Software engineering II (2), programming on mobile devices (3)</td><td data-label="Courses" class="n">28</td></tr>
+              <tr><td data-label="University"><span class="uni"><img class="org-logo" src="assets/orgs/ean.webp" width="160" height="160" alt="" loading="lazy"><span>School of Business Administration (EAN)</span></span></td><td data-label="Program"><strong>Faculty of Modern Languages</strong></td><td data-label="Semesters">2003-1</td><td data-label="Subjects">Computer science II</td><td data-label="Courses" class="n">1</td></tr>
+              <tr><td data-label="University"><span class="uni"><img class="org-logo" src="assets/orgs/san-martin.webp" width="160" height="160" alt="" loading="lazy"><span>San Martín University Foundation</span></span></td><td data-label="Program"><strong>School of Engineering</strong></td><td data-label="Semesters">2000-1 to 2011-1</td><td data-label="Subjects">Software construction II, enterprise architecture, databases (2), .NET, Programming II (3), Internet-oriented applications, creativity and technology, object-oriented programming workshop (7), object-oriented programming fundamentals, human-machine interaction, project management and development</td><td data-label="Courses" class="n">20</td></tr>
+              <tr><td data-label="University"><span class="uni"><img class="org-logo" src="assets/orgs/san-martin.webp" width="160" height="160" alt="" loading="lazy"><span>San Martín University Foundation</span></span></td><td data-label="Program"><strong>School of Systems Engineering</strong></td><td data-label="Semesters">1999-1 to 2003-2</td><td data-label="Subjects">Programming I (7), Programming II (5), object-oriented programming (2), data structures, databases, introduction to engineering (4)</td><td data-label="Courses" class="n">20</td></tr>
+              <tr><td data-label="University"><span class="uni"><img class="org-logo" src="assets/orgs/san-martin.webp" width="160" height="160" alt="" loading="lazy"><span>San Martín University Foundation</span></span></td><td data-label="Program"><strong>Finance and International Relations, Accounting, Business Administration, Advertising</strong></td><td data-label="Semesters">1999-1 to 2003-2</td><td data-label="Subjects">Computer science I and II in Finance, Accounting and Business Administration; Adobe Illustrator in Advertising</td><td data-label="Courses" class="n">7</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </details>
+
       </div>
     </section>
-    <!--Footer-->
-    <footer class="bg-gray-100">
-      <div class="container mx-auto px-6 pt-10 pb-6">
-        <div class="flex flex-wrap">
-          <div class="w-full md:w-1/4 text-center md:text-left">
-            <h5 class="uppercase mb-6 font-bold">Links</h5>
-            <ul class="mb-4">
-              <li class="mt-2">
-                <a
-                  href="#"
-                  class="hover:underline text-gray-600 hover:text-orange-500"
-                  >FAQ</a
-                >
-              </li>
-              <li class="mt-2">
-                <a
-                  href="#"
-                  class="hover:underline text-gray-600 hover:text-orange-500"
-                  >Ayuda</a
-                >
-              </li>
-              <li class="mt-2">
-                <a
-                  href="#"
-                  class="hover:underline text-gray-600 hover:text-orange-500"
-                  >Soporte</a
-                >
-              </li>
-            </ul>
+
+    <section class="band band--camel life" id="timeline" aria-labelledby="h-life">
+      <div class="wrap">
+        <h2 id="h-life">The long view</h2>
+        <p class="lede">Engineering and teaching, side by side, from 1996 to today.</p>
+        <details class="archive" open>
+          <summary><span>Timeline</span><small>1996 – today · 24 organizations</small></summary>
+          <p class="legend" aria-hidden="true"><span class="k k--e"></span>Engineering <span class="k k--t"></span>Teaching <span class="k k--d"></span>Program director</p>
+          <div class="lanes-wrap" style="--n:31">
+            <ol class="axis" aria-hidden="true"><li style="--x:4">2000</li><li style="--x:9">2005</li><li style="--x:14">2010</li><li style="--x:19">2015</li><li style="--x:24">2020</li><li style="--x:29">2025</li></ol>
+            <ol class="lanes">
+          <li><span class="lane-name"><span class="org-logo org-logo--mono" aria-hidden="true">DP</span><span>Digital Portfolio<small>1996 · instructor</small></span></span><span class="track" aria-hidden="true"><span class="bar bar--t" style="--s:0;--w:1"></span></span></li>
+          <li><span class="lane-name"><span class="org-logo org-logo--mono" aria-hidden="true">MT</span><span>Márquez y Trivín<small>1996 · developer</small></span></span><span class="track" aria-hidden="true"><span class="bar bar--e" style="--s:0;--w:1"></span></span></li>
+          <li><span class="lane-name"><span class="org-logo org-logo--mono" aria-hidden="true">OR</span><span>Orion<small>1998 · developer</small></span></span><span class="track" aria-hidden="true"><span class="bar bar--e" style="--s:2;--w:1"></span></span></li>
+          <li><span class="lane-name"><img class="org-logo" src="assets/orgs/san-martin.webp" width="160" height="160" alt="" loading="lazy"><span>San Martín University Foundation<small>1999 – 2005 webmaster, head of R&amp;D lab · 1999 – 2011 teaching</small></span></span><span class="track" aria-hidden="true"><span class="bar bar--e up" style="--s:3;--w:7"></span><span class="bar bar--t dn" style="--s:3;--w:13"></span></span></li>
+          <li><span class="lane-name"><span class="org-logo org-logo--mono" aria-hidden="true">BK</span><span>Boink Inc.<small>2000 · webmaster</small></span></span><span class="track" aria-hidden="true"><span class="bar bar--e" style="--s:4;--w:1"></span></span></li>
+          <li><span class="lane-name"><span class="org-logo org-logo--mono" aria-hidden="true">RS</span><span>Red de Solidaridad Social<small>2000 – 2001 · webmaster</small></span></span><span class="track" aria-hidden="true"><span class="bar bar--e" style="--s:4;--w:2"></span></span></li>
+          <li><span class="lane-name"><span class="org-logo org-logo--mono" aria-hidden="true">SX</span><span>Silex Integral Solutions<small>2001 – 2002 · engineer</small></span></span><span class="track" aria-hidden="true"><span class="bar bar--e" style="--s:5;--w:2"></span></span></li>
+          <li><span class="lane-name"><img class="org-logo" src="assets/orgs/ean.webp" width="160" height="160" alt="" loading="lazy"><span>EAN<small>2003 · teaching</small></span></span><span class="track" aria-hidden="true"><span class="bar bar--t" style="--s:7;--w:1"></span></span></li>
+          <li><span class="lane-name"><img class="org-logo" src="assets/orgs/aranda.webp" width="160" height="160" alt="" loading="lazy"><span>Aranda Software<small>2006 · engineer</small></span></span><span class="track" aria-hidden="true"><span class="bar bar--e" style="--s:10;--w:1"></span></span></li>
+          <li><span class="lane-name"><img class="org-logo" src="assets/orgs/dhl.webp" width="160" height="160" alt="" loading="lazy"><span>Innovasoft · DHL<small>2006 – 2009 · engineer</small></span></span><span class="track" aria-hidden="true"><span class="bar bar--e" style="--s:10;--w:4"></span></span></li>
+          <li><span class="lane-name"><img class="org-logo" src="assets/orgs/sabana.webp" width="160" height="160" alt="" loading="lazy"><span>University of La Sabana<small>2007 – 2009 · teaching</small></span></span><span class="track" aria-hidden="true"><span class="bar bar--t" style="--s:11;--w:3"></span></span></li>
+          <li><span class="lane-name"><img class="org-logo" src="assets/orgs/lunel.webp" width="160" height="160" alt="" loading="lazy"><span>Lunel IE<small>2008 – 2009 project leader · 2013 – 2014 architect</small></span></span><span class="track" aria-hidden="true"><span class="bar bar--e" style="--s:12;--w:2"></span><span class="bar bar--e" style="--s:17;--w:2"></span></span></li>
+          <li><span class="lane-name"><img class="org-logo" src="assets/orgs/semana.webp" width="160" height="160" alt="" loading="lazy"><span>Publicaciones Semana<small>2009 – 2011 · engineer</small></span></span><span class="track" aria-hidden="true"><span class="bar bar--e" style="--s:13;--w:3"></span></span></li>
+          <li><span class="lane-name"><span class="org-logo org-logo--mono" aria-hidden="true">PB</span><span>PB Informática<small>2011 · software architect</small></span></span><span class="track" aria-hidden="true"><span class="bar bar--e" style="--s:15;--w:1"></span></span></li>
+          <li><span class="lane-name"><img class="org-logo" src="assets/orgs/buenaventura.webp" width="160" height="160" alt="" loading="lazy"><span>San Buenaventura University<small>2012 – 2013 · research coordinator and lecturer</small></span></span><span class="track" aria-hidden="true"><span class="bar bar--t" style="--s:16;--w:2"></span></span></li>
+          <li><span class="lane-name"><img class="org-logo" src="assets/orgs/sena.webp" width="160" height="160" alt="" loading="lazy"><span>SENA<small>2014 – 2015 · software engineer</small></span></span><span class="track" aria-hidden="true"><span class="bar bar--e" style="--s:18;--w:2"></span></span></li>
+          <li><span class="lane-name"><img class="org-logo" src="assets/orgs/ucompensar.webp" width="160" height="160" alt="" loading="lazy"><span>UCompensar<small>2015 – 2017 · program director</small></span></span><span class="track" aria-hidden="true"><span class="bar bar--d" style="--s:19;--w:3"></span></span></li>
+          <li><span class="lane-name"><img class="org-logo" src="assets/orgs/santo-tomas-bogota.webp" width="160" height="160" alt="" loading="lazy"><span>Santo Tomás University, Bogotá<small>2017 – 2022 · professor and researcher</small></span></span><span class="track" aria-hidden="true"><span class="bar bar--t" style="--s:21;--w:6"></span></span></li>
+          <li><span class="lane-name"><img class="org-logo" src="assets/orgs/poli.webp" width="160" height="160" alt="" loading="lazy"><span>Politécnico Grancolombiano<small>2017 – 2019 ICT School director · 2020 teaching</small></span></span><span class="track" aria-hidden="true"><span class="bar bar--d" style="--s:21;--w:3"></span><span class="bar bar--t" style="--s:24;--w:1"></span></span></li>
+          <li><span class="lane-name"><img class="org-logo" src="assets/orgs/santo-tomas-bucaramanga.webp" width="160" height="160" alt="" loading="lazy"><span>Santo Tomás University, Bucaramanga<small>2020 – 2022 · teaching</small></span></span><span class="track" aria-hidden="true"><span class="bar bar--t" style="--s:24;--w:3"></span></span></li>
+          <li><span class="lane-name"><img class="org-logo" src="assets/orgs/nacional.webp" width="160" height="160" alt="" loading="lazy"><span>National University of Colombia<small>2021 · teaching</small></span></span><span class="track" aria-hidden="true"><span class="bar bar--t" style="--s:25;--w:1"></span></span></li>
+          <li><span class="lane-name"><img class="org-logo" src="assets/orgs/epam.webp" width="160" height="160" alt="" loading="lazy"><span>EPAM Systems<small>2022 – 2026 MSC Cruises · 2026 – today GoodRx</small></span></span><span class="track" aria-hidden="true"><span class="bar bar--e" style="--s:26;--w:5"></span></span></li>
+          <li><span class="lane-name"><img class="org-logo" src="assets/orgs/cesa.webp" width="160" height="160" alt="" loading="lazy"><span>CESA<small>2022 – 2023 · teaching</small></span></span><span class="track" aria-hidden="true"><span class="bar bar--t" style="--s:26;--w:2"></span></span></li>
+          <li><span class="lane-name"><img class="org-logo" src="assets/orgs/distrital.webp" width="160" height="160" alt="" loading="lazy"><span>Universidad Distrital<small>2023 · teaching</small></span></span><span class="track" aria-hidden="true"><span class="bar bar--t" style="--s:27;--w:1"></span></span></li>
+            </ol>
           </div>
-          <div class="w-full md:w-1/4 text-center md:text-left">
-            <h5 class="uppercase mb-6 font-bold">Legal</h5>
-            <ul class="mb-4">
-              <li class="mt-2">
-                <a
-                  href="#"
-                  class="hover:underline text-gray-600 hover:text-orange-500"
-                  >Términos</a
-                >
-              </li>
-              <li class="mt-2">
-                <a
-                  href="#"
-                  class="hover:underline text-gray-600 hover:text-orange-500"
-                  >Privacidad</a
-                >
-              </li>
-            </ul>
-          </div>
-          <div class="w-full md:w-1/4 text-center md:text-left">
-            <h5 class="uppercase mb-6 font-bold">Social</h5>
-            <ul class="mb-4">
-              <li class="mt-2">
-                <a
-                  href="#"
-                  class="hover:underline text-gray-600 hover:text-orange-500"
-                  >YouTube</a
-                >
-              </li>
-              <li class="mt-2">
-                <a
-                  href="#"
-                  class="hover:underline text-gray-600 hover:text-orange-500"
-                  >Linkedin</a
-                >
-              </li>
-              <li class="mt-2">
-                <a
-                  href="#"
-                  class="hover:underline text-gray-600 hover:text-orange-500"
-                  >Twitter</a
-                >
-              </li>
-            </ul>
-          </div>
-          <div class="w-full md:w-1/4 text-center md:text-left">
-            <h5 class="uppercase mb-6 font-bold">Compañía</h5>
-            <ul class="mb-4">
-              <li class="mt-2">
-                <a
-                  href="#"
-                  class="hover:underline text-gray-600 hover:text-orange-500"
-                  >Blog Oficial</a
-                >
-              </li>
-              <li class="mt-2">
-                <a
-                  href="#"
-                  class="hover:underline text-gray-600 hover:text-orange-500"
-                  >Acerca</a
-                >
-              </li>
-              <li class="mt-2">
-                <a
-                  href="#"
-                  class="hover:underline text-gray-600 hover:text-orange-500"
-                  >Contacto</a
-                >
-              </li>
-            </ul>
-          </div>
-        </div>
+        </details>
       </div>
-    </footer>
-  </body>
+    </section>
+
+    <section class="band band--cert" id="certifications" aria-labelledby="h-cert">
+      <div class="wrap">
+        <h2 id="h-cert">Certifications &amp; training</h2>
+        <p class="lead lead--small">Credentials in AI and agent development, cloud teaching and agile delivery. The complete list is also on <a href="https://www.linkedin.com/in/johncardozo/" rel="me noopener">LinkedIn</a>.</p>
+
+        <h3 class="group">AI and agents</h3>
+        <ul class="cert-grid">
+            <li class="cert cert--feature">
+              <span class="logo logo--google" role="img" aria-label="Google"></span>
+              <div class="cert-body">
+                <p class="vendor">Google</p>
+                <h4>Certified Partner Specialist: Gemini Agent Development</h4>
+                <p class="meta"><span class="type type--cert">Certification</span>Sep 2026 · valid to Mar 2027</p>
+              </div>
+              <a class="verify" href="https://www.credly.com/badges/5057c9d2-69f5-4c6d-8f88-4f1abc23914a" rel="noopener">Verify credential<span class="sr"> for Certified Partner Specialist: Gemini Agent Development</span></a>
+            </li>
+            <li class="cert cert--feature">
+              <span class="logo logo--openai" role="img" aria-label="OpenAI"></span>
+              <div class="cert-body">
+                <p class="vendor">OpenAI</p>
+                <h4>OpenAI Cyber Deployment Practitioner</h4>
+                <p class="meta"><span class="type type--cert">Certification</span>Aug 2026 · valid to Aug 2027</p>
+              </div>
+            </li>
+            <li class="cert">
+              <span class="logo logo--anthropic" role="img" aria-label="Anthropic"></span>
+              <div class="cert-body">
+                <p class="vendor">Anthropic</p>
+                <h4>Claude Code 101</h4>
+                <p class="meta"><span class="type">Training</span>May 2026</p>
+              </div>
+              <a class="verify" href="https://verify.skilljar.com/c/bw4j678qcjeg" rel="noopener">Verify credential<span class="sr"> for Claude Code 101</span></a>
+            </li>
+            <li class="cert">
+              <span class="logo logo--anthropic" role="img" aria-label="Anthropic"></span>
+              <div class="cert-body">
+                <p class="vendor">Anthropic</p>
+                <h4>Claude 101</h4>
+                <p class="meta"><span class="type">Training</span>May 2026</p>
+              </div>
+              <a class="verify" href="https://verify.skilljar.com/c/t6965g5bupy8" rel="noopener">Verify credential<span class="sr"> for Claude 101</span></a>
+            </li>
+            <li class="cert">
+              <span class="logo logo--google" role="img" aria-label="Google"></span>
+              <div class="cert-body">
+                <p class="vendor">Google</p>
+                <h4>Accelerate Development with Antigravity</h4>
+                <p class="meta"><span class="type">Training</span>Sep 2026</p>
+              </div>
+              <a class="verify" href="https://www.credly.com/badges/7dd5f87d-3e4e-44df-b613-81c36ca40ab5" rel="noopener">Verify credential<span class="sr"> for Accelerate Development with Antigravity</span></a>
+            </li>
+            <li class="cert">
+              <span class="logo logo--google" role="img" aria-label="Google"></span>
+              <div class="cert-body">
+                <p class="vendor">Google</p>
+                <h4>Deploy an Agent with Agent Development Kit (ADK)</h4>
+                <p class="meta"><span class="type">Training</span>Sep 2026</p>
+              </div>
+            </li>
+            <li class="cert">
+              <span class="logo logo--google" role="img" aria-label="Google"></span>
+              <div class="cert-body">
+                <p class="vendor">Google</p>
+                <h4>Evaluate and Improve Agent Development Kit Agents</h4>
+                <p class="meta"><span class="type">Training</span>Sep 2026</p>
+              </div>
+              <a class="verify" href="https://www.credly.com/badges/3f32ac2a-513f-465a-9313-b456b0908c15" rel="noopener">Verify credential<span class="sr"> for Evaluate and Improve Agent Development Kit Agents</span></a>
+            </li>
+            <li class="cert">
+              <span class="logo logo--epam" role="img" aria-label="EPAM"></span>
+              <div class="cert-body">
+                <p class="vendor">EPAM</p>
+                <h4>AI Literacy Program</h4>
+                <p class="meta"><span class="type">Training</span>Oct 2024</p>
+              </div>
+            </li>
+        </ul>
+
+        <h3 class="group">Cloud, teaching and agile</h3>
+        <ul class="cert-grid">
+            <li class="cert">
+              <span class="logo logo--aws" role="img" aria-label="Amazon Web Services"></span>
+              <div class="cert-body">
+                <p class="vendor">Amazon Web Services</p>
+                <h4>AWS Academy Certified Educator</h4>
+                <p class="meta"><span class="type">Achievement</span>Jul 2020 – Jun 2024<span class="status">Expired</span></p>
+              </div>
+              <a class="verify" href="https://www.credly.com/badges/1709a75c-1298-4349-9497-53e0063b0d01" rel="noopener">Verify credential<span class="sr"> for AWS Academy Certified Educator</span></a>
+            </li>
+            <li class="cert">
+              <span class="logo logo--aws" role="img" aria-label="Amazon Web Services"></span>
+              <div class="cert-body">
+                <p class="vendor">Amazon Web Services</p>
+                <h4>AWS Academy Educator</h4>
+                <p class="meta"><span class="type">Achievement</span><span class="status">Expired</span></p>
+              </div>
+              <a class="verify" href="https://www.credly.com/badges/21cb83b7-8edf-4702-99da-af8237ebced7" rel="noopener">Verify credential<span class="sr"> for AWS Academy Educator</span></a>
+            </li>
+            <li class="cert">
+              <span class="logo logo--aws" role="img" aria-label="Amazon Web Services"></span>
+              <div class="cert-body">
+                <p class="vendor">Amazon Web Services</p>
+                <h4>AWS Academy Accredited Educator</h4>
+                <p class="meta"><span class="type">Achievement</span>2019 – 2022<span class="status">Expired</span></p>
+              </div>
+              <a class="verify" href="https://www.credly.com/badges/6e5c03d1-cb93-44f2-b837-22e2a87356fb" rel="noopener">Verify credential<span class="sr"> for AWS Academy Accredited Educator</span></a>
+            </li>
+            <li class="cert">
+              <span class="logo logo--aws" role="img" aria-label="Amazon Web Services"></span>
+              <div class="cert-body">
+                <p class="vendor">Amazon Web Services</p>
+                <h4>AWS Certified Cloud Practitioner</h4>
+                <p class="meta"><span class="type type--cert">Certification</span>2020 – 2023<span class="status">Expired</span></p>
+              </div>
+              <a class="verify" href="https://www.credly.com/badges/f9a6f274-7bd2-4812-815a-8f0dac9c0b54" rel="noopener">Verify credential<span class="sr"> for AWS Certified Cloud Practitioner</span></a>
+            </li>
+            <li class="cert">
+              <span class="logo logo--scrumstudy" role="img" aria-label="SCRUMstudy"></span>
+              <div class="cert-body">
+                <p class="vendor">SCRUMstudy</p>
+                <h4>Scrum Fundamentals Certified</h4>
+                <p class="meta"><span class="type type--cert">Certification</span>Feb 2020</p>
+              </div>
+            </li>
+        </ul>
+
+        <h3 class="group">Data</h3>
+        <ul class="cert-grid">
+            <li class="cert">
+              <span class="logo logo--datacamp" role="img" aria-label="DataCamp"></span>
+              <div class="cert-body">
+                <p class="vendor">DataCamp</p>
+                <h4>Intermediate Python for Data Science</h4>
+                <p class="meta"><span class="type">Training</span>Jan 2018</p>
+              </div>
+            </li>
+            <li class="cert">
+              <span class="logo logo--datacamp" role="img" aria-label="DataCamp"></span>
+              <div class="cert-body">
+                <p class="vendor">DataCamp</p>
+                <h4>Introduction to Data Science in Python</h4>
+                <p class="meta"><span class="type">Training</span>Jan 2018</p>
+              </div>
+            </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="band band--cocoa contact" id="contact" aria-labelledby="h-contact">
+      <div class="wrap">
+        <h2 id="h-contact">Get in touch</h2>
+        <p>For engineering roles, academic collaborations, teaching and advising. The quickest way is email.</p>
+        <a class="pill" href="mailto:johncardozo@gmail.com">johncardozo@gmail.com</a>
+        <ul class="links">
+          <li><a href="https://www.linkedin.com/in/johncardozo/" rel="me noopener">LinkedIn</a></li>
+          <li><a href="https://github.com/johncardozo" rel="me noopener">GitHub</a></li>
+          <li><a href="https://orcid.org/0000-0002-8096-9887" rel="me noopener">ORCID</a></li>
+          <li><a href="https://scholar.google.com/citations?user=i2v1zTAAAAAJ" rel="me noopener">Google Scholar</a></li>
+        </ul>
+        <footer>
+          <p>© <span id="year">2026</span> John Cardozo · Bogotá, Colombia</p>
+          <p class="privacy">No cookies and no ad tracking. Visits are counted anonymously with Cloudflare Web Analytics. Your light/dark choice is stored only in your browser.</p>
+        </footer>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/main.js" defer></script>
+
+  <!-- Cloudflare Web Analytics -->
+  <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "44152bb235ec47218d955d93cd46962e"}'></script>
+  <!-- End Cloudflare Web Analytics -->
+</body>
 </html>
