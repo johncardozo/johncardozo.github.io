@@ -100,7 +100,7 @@ body {
 ::selection { background: var(--selection); color: var(--selection-ink); }
 
 /* ---------- Bands: each sets its own local palette ---------- */
-.band { background: var(--bg); color: var(--fg); padding: clamp(4rem, 9vw, 7.5rem) 0; }
+.band { background: var(--bg); color: var(--fg); padding: clamp(2.5rem, 5.5vw, 4.5rem) 0; }
 .band--night  { --bg: #1e2026; --fg: #f9f0ec; --soft: #c9bdb6; --rule: #3a3b42; --accent: #dcc0a0; --big: #ac8054; }
 .band--cocoa  { --bg: #593f36; --fg: #f9f0ec; --soft: #d9c8bf; --rule: #7d6056; --accent: #dcc0a0; --big: #dcc0a0; }
 .band--deep   { --bg: var(--deep); --fg: var(--paper-ink); --soft: var(--paper-soft); --rule: var(--paper-rule); --accent: var(--paper-accent); --big: var(--paper-accent); }
@@ -497,3 +497,5 @@ footer .privacy{margin-top:.4rem;font-size:.8rem}
 .contact-link:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
 .contact footer { margin-top: clamp(3rem, 6vw, 5rem); }
 @media (max-width: 62rem) { .contact-grid { grid-template-columns: 1fr; } }
+#ai .lead { font-size: clamp(1.1rem, 1.65vw, 1.3rem); line-height: 1.6; font-weight: 300; max-width: 80%; text-wrap: pretty; letter-spacing: 0; margin-bottom: 2.25rem; }
+@media (max-width: 62rem) { #ai .lead { max-width: none; } }
