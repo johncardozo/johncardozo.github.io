@@ -47,7 +47,6 @@ Binding visual constraints from the user: the palette of the RBI reference (Beha
 
 ## Evidence on Hand
 
-- CV sources: `Personal/Hoja de vida/cv/cv-from-epam.txt` and `cv-from-notion.zip` (iCloud).
 - Portrait: `Personal/Avatars/avatar-suit-ai-1.png` (1024x1024). User-supplied photo of John; the "ai" in the filename refers only to AI being used for the background (user clarified), so it is fine to ship.
 - Links on record: LinkedIn linkedin.com/in/johncardozo, ORCID 0000-0002-8096-9887, Google Scholar, CvLAC, Credly badges.
 - Not available: testimonials, project screenshots, a GitHub project list. Do not invent any.
