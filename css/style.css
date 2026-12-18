@@ -198,8 +198,8 @@ a:hover { text-decoration-color: currentColor; }
 
 /* ---------- Education & skills ---------- */
 .two-col { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: clamp(2.5rem, 7vw, 7rem); }
-.edu { display: grid; grid-template-columns: 3.25rem minmax(0, 1fr); column-gap: 1.1rem; margin: 0 0 1.75rem; padding-bottom: 1.75rem; border-bottom: 1px solid var(--rule); }
-.edu:last-child { border-bottom: 0; margin-bottom: 0; padding-bottom: 0; }
+.edu { display: grid; grid-template-columns: 3.25rem minmax(0, 1fr); column-gap: 1.1rem; margin: 0 0 1rem; padding: clamp(1.1rem, 2.2vw, 1.5rem); border: 1px solid var(--rule); border-radius: 12px; background: color-mix(in srgb, var(--fg) 4%, transparent); }
+.edu:last-child { margin-bottom: 0; }
 .edu h3 { font-size: 1.2rem; font-weight: 600; margin: 0; line-height: 1.35; }
 .edu .org { margin: .15rem 0 .35rem; color: var(--accent); font-style: italic; }
 .edu .yr { font-family: var(--sans); font-size: .88rem; font-weight: 600; color: var(--soft); }

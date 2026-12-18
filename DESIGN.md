@@ -274,7 +274,7 @@ Cocoa band. A figures row (`dl`, three columns on desktop, two on phone) in the 
 A paper band (Soft Ivory in light, Midnight Ink in dark, following the theme) titled "The long view"; bars and legend swatches use the foreground colour (ink on ivory, ivory on ink). One row per organisation, in order of first year, with a logo tile and a small role line. A shared 1996 to 2026 axis with gridlines every five years. Three bar styles: solid ink pill for engineering, hatched pill for teaching, outlined pill for program director; rows that mix kinds stack the two bars. Bars are CSS only (`--s` start, `--w` width, `--n` axis length). On phones the track drops under the name and the axis hides.
 
 ### Education and Skills
-Education entries: 600 serif title, italic accent institution, sans year, soft description, hairline between. Skills: definition list, sans 700 accent term, serif description, ruled between.
+Education entries are cards (12px radius, 1px band-rule border, 4% foreground tint, 1rem apart) with the organisation logo tile at left: 600 serif title, italic accent institution, sans year, soft description. Skills: definition list, sans 700 accent term, serif description, ruled between.
 
 ## Do's and Don'ts
 
