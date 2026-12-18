@@ -236,7 +236,7 @@ Square and ruled, with one soft corner. Round forms are the Email pill (999px), 
 ## Components
 
 ### Header
-Sticky, 4rem min, paper ground (ivory or #16181d, follows theme) with a 1px paper-rule bottom border. Cinzel uppercase name mark (1.05rem, 0.14em) in paper ink left; Nunito Sans 600 nav links in paper soft that darken to paper ink; compact camel pill and round toggle right. Under 62rem the nav drops to wrapping rows beneath.
+Sticky, 4rem min, paper ground (ivory or #16181d, follows theme) with a 1px paper-rule bottom border. Cinzel uppercase name mark (1.05rem, 0.14em) in paper ink left; Nunito Sans 600 nav links in paper soft that darken to paper ink; round theme toggle right (no Email button in the header; email lives in the hero and the contact band). Under 62rem (when JavaScript runs) the links move into a "Menu" pill button (outline, Nunito 700, CSS chevron that flips when open) that opens a full-width panel under the header: Cinzel uppercase links at 1.05rem, 0.12em, ruled between. It closes on link tap, Escape (focus returns to the button), outside tap or growing past 62rem. Without JavaScript the links wrap in rows beneath the header as before.
 
 ### Buttons
 - **Pill CTA ("Email me"):** camel fill, midnight label, Nunito Sans 700, 0.95rem, 999px radius, `.7rem 1.5rem` (compact `.5rem 1.1rem` in the header). Hover fills with paper ink and the label takes paper ground.
@@ -260,6 +260,9 @@ A compact horizontal card in a 12-column grid (span 4; span 6 on tablet, 12 on p
 
 ### Organisation Logo Tile
 A square identity mark that leads each Career, Earlier career and Education entry: 3.25rem, 8px radius, white ground, 1px band-hairline border, 0.2rem inset, contained image (2.5rem and 6px in the earlier-career list). Where no logo exists a monogram tile replaces it: Cinzel initials on a 16% accent tint of the band ground, in band ink. On EPAM client roles an inline 1.9rem client mark (4px radius, white, hairline) precedes the client name in the italic organisation line. Tiles stay white in both themes so full-colour institutional marks remain legible; they are the one place colour logos appear.
+
+### Hero Actions
+Three matching outline pills, each with a 1.1rem stroke icon (envelope, LinkedIn, GitHub; the same 1.7 stroke as the theme toggle): Nunito 600 0.95rem, 1px paper-rule border, paper ink text. "Email me" is the lead: camel border, a 14% camel tint and a camel icon, so it stands out without a different shape. Hover turns border and text camel. Tightened under 40rem so all three fit one row on a 390px phone.
 
 ### Archive Disclosure
 A native `<details class="archive">` used for "The early years" (Career), "All programs" (Teaching) and "Timeline" (The long view); all start collapsed. Summary row: Cinzel caps in the band accent, a CSS-border chevron that rotates when open, a right-aligned sans hint ("Click to expand", "Click to collapse" when open, drawn in CSS and hidden from screen readers) followed by the count ("4 roles", "18 programs · 120 courses"; it drops to its own line on phones), hairlines above and below. No JavaScript; the content stays in the HTML. Prints open.

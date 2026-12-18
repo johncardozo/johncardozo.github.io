@@ -18,6 +18,27 @@
   });
   sync();
 
+  // Compact menu (tablet and phone).
+  var header = document.querySelector(".site-header");
+  var menuBtn = header && header.querySelector(".menu-toggle");
+  if (menuBtn) {
+    var setMenu = function (open, returnFocus) {
+      header.classList.toggle("menu-open", open);
+      menuBtn.setAttribute("aria-expanded", open ? "true" : "false");
+      if (open) { var first = header.querySelector("nav a"); if (first) first.focus(); }
+      else if (returnFocus) menuBtn.focus();
+    };
+    menuBtn.addEventListener("click", function () { setMenu(!header.classList.contains("menu-open")); });
+    header.querySelector("nav").addEventListener("click", function (e) { if (e.target.closest("a")) setMenu(false); });
+    document.addEventListener("click", function (e) {
+      if (header.classList.contains("menu-open") && !header.contains(e.target)) setMenu(false);
+    });
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && header.classList.contains("menu-open")) setMenu(false, true);
+    });
+    matchMedia("(min-width: 62.01rem)").addEventListener("change", function (e) { if (e.matches) setMenu(false); });
+  }
+
   // Career length is computed from the start year, so it never goes stale.
   [].forEach.call(document.querySelectorAll("[data-years-since]"), function (el) {
     var n = new Date().getFullYear() - (+el.dataset.yearsSince);
