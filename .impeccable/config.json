@@ -25,7 +25,7 @@
           "index.html"
         ],
         "createdAt": "2026-12-17T17:09:18.621Z",
-        "reason": "false positive: monogram tiles (UST, LIE, PB, INN) use var(--fg) on a tint of the accent; measured 10.7:1 light, 11.2:1 dark (deep band), 6.2:1 on cocoa. Detector reads #000 on the dark-theme tint. Claude triaged, not user-confirmed"
+        "reason": "false positive: the detector cannot resolve CSS variables and reads #000 on the monogram tile tint. Lighthouse (real browser) passes color-contrast in both themes with every collapsed section open (2026-12-17). Claude triaged, not user-confirmed"
       }
     ]
   }
