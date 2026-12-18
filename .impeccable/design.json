@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-17T18:27:17Z",
+  "generatedAt": "2026-12-18T02:00:00Z",
   "title": "Design System: John Cardozo, Online CV",
   "extensions": {
     "colorMeta": {
@@ -207,7 +207,7 @@
       },
       "display-figure": {
         "displayName": "Display, figure",
-        "purpose": "The four giant numerals that act as tabs."
+        "purpose": "The giant numerals of the two static figure rows (4.75rem software development, 3.5rem teaching)."
       },
       "display-section": {
         "displayName": "Display, section",
@@ -227,7 +227,7 @@
       },
       "label": {
         "displayName": "Label",
-        "purpose": "Dates, nav, figure labels, skill terms, tags, footer."
+        "purpose": "Dates, nav, menu button, figure labels and hints, skill terms, tags, archive hints, contact labels, footer."
       }
     },
     "shadows": [
@@ -241,23 +241,32 @@
       {
         "name": "ease",
         "value": "cubic-bezier(0.16, 1, 0.3, 1)",
-        "purpose": "Hero rise (1s), evidence panel rise (.6s) and figure underline scale (.5s). All disabled under prefers-reduced-motion."
+        "purpose": "Hero rise (1s), menu panel drop-in (.22s), archive and menu chevron rotation (.25 to .3s) and cert card lift. All disabled under prefers-reduced-motion."
       },
       {
         "name": "color-transition",
         "value": ".2s",
-        "purpose": "Pill fill, link underline, toggle colour changes."
+        "purpose": "Pill and hero-link fills, link underline, toggle, menu button, contact icon and archive colour changes."
       },
       {
         "name": "card-lift",
         "value": "transform .35s var(--ease)",
         "purpose": "Certification cards rise 2px on hover; disabled under prefers-reduced-motion."
+      },
+      {
+        "name": "count-up",
+        "value": "JS, once on scroll into view",
+        "purpose": "Both figure rows count to their final values once; reduced motion shows final values."
       }
     ],
     "breakpoints": [
       {
         "name": "tablet",
         "value": "62rem"
+      },
+      {
+        "name": "table-to-cards",
+        "value": "50rem"
       },
       {
         "name": "phone",
@@ -280,18 +289,18 @@
       },
       {
         "asset": "assets/orgs/*.webp",
-        "origin": "Organisation logos for career and education tiles; identify employers and institutions only."
+        "origin": "Organisation and university logos for career, education, timeline and programs-table tiles; identify employers and institutions only."
       }
     ]
   },
   "components": [
     {
-      "name": "Email Pill",
+      "name": "Hero Action Pills",
       "kind": "button",
       "refersTo": "button-pill",
-      "description": "The one primary action: camel pill with midnight label; fills with paper ink on hover.",
-      "html": "<a class=\"ds-pill\" href=\"#\">Email me</a>",
-      "css": ".ds-pill { display: inline-flex; align-items: center; gap: .5rem; padding: .7rem 1.5rem; border-radius: 999px; background: #ac8054; color: #1e2026; font-family: 'Nunito Sans', system-ui, sans-serif; font-weight: 700; font-size: .95rem; letter-spacing: .02em; text-decoration: none; transition: background-color .2s; } .ds-pill:hover { background: #1e2026; color: #f9f0ec; } .ds-pill:focus-visible { outline: 3px solid #1e2026; outline-offset: 3px; }"
+      "description": "Three matching outline pills with 1.1rem stroke icons (envelope, LinkedIn, GitHub); Email me is the lead with a camel border, 14% camel tint and camel icon. Hover turns border and text camel.",
+      "html": "<div class=\"ds-actions\"><a class=\"ds-link ds-link--lead\" href=\"#\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><rect x=\"3\" y=\"5\" width=\"18\" height=\"14\" rx=\"2\"/><path d=\"M3 7l9 6 9-6\"/></svg>Email me</a><a class=\"ds-link\" href=\"#\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"2\"/><path d=\"M8 11v5M8 8v.01M12 16v-5M12 13a3 3 0 0 1 6 0v3\"/></svg>LinkedIn</a></div>",
+      "css": ".ds-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem; background: #f9f0ec; padding: 1rem; font-family: 'Nunito Sans', system-ui, sans-serif; font-weight: 600; } .ds-link { display: inline-flex; align-items: center; gap: .6rem; padding: .65rem 1.25rem; border: 1px solid #e2d3ca; border-radius: 999px; color: #1e2026; font-family: 'Nunito Sans', system-ui, sans-serif; font-size: .95rem; font-weight: 600; letter-spacing: .02em; text-decoration: none; transition: border-color .2s, background-color .2s, color .2s; } .ds-link svg { width: 1.1rem; height: 1.1rem; flex: none; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; } .ds-link:hover { border-color: #85592f; color: #85592f; } .ds-link--lead { border-color: #85592f; background: color-mix(in srgb, #85592f 14%, transparent); } .ds-link--lead svg { color: #85592f; } .ds-link--lead:hover { background: color-mix(in srgb, #85592f 24%, transparent); } .ds-link:focus-visible { outline: 2px solid #85592f; outline-offset: 3px; }"
     },
     {
       "name": "Theme Toggle",
@@ -299,23 +308,31 @@
       "refersTo": "theme-toggle",
       "description": "2.4rem round outline button with a sun icon; swaps the paper bands between light and dark.",
       "html": "<button class=\"ds-toggle\" type=\"button\" aria-label=\"Switch to dark mode\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"4\"/><path d=\"M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4\"/></svg></button>",
-      "css": ".ds-toggle { display: inline-flex; align-items: center; justify-content: center; width: 2.4rem; height: 2.4rem; background: none; border: 1px solid #e2d3ca; color: #593f36; border-radius: 50%; cursor: pointer; transition: color .2s, border-color .2s; } .ds-toggle:hover { color: #f9f0ec; border-color: #593f36; } .ds-toggle:focus-visible { outline: 3px solid #85592f; outline-offset: 3px; } .ds-toggle svg { width: 1.05rem; height: 1.05rem; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }"
+      "css": ".ds-toggle { display: inline-flex; align-items: center; justify-content: center; width: 2.4rem; height: 2.4rem; background: none; border: 1px solid #e2d3ca; color: #593f36; border-radius: 50%; cursor: pointer; transition: color .2s, border-color .2s; } .ds-toggle:hover { color: #1e2026; border-color: #593f36; } .ds-toggle:focus-visible { outline: 3px solid #85592f; outline-offset: 3px; } .ds-toggle svg { width: 1.05rem; height: 1.05rem; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }"
     },
     {
       "name": "Site Header",
       "kind": "nav",
       "refersTo": "header",
-      "description": "Sticky 4rem theme-aware paper bar: Cinzel name mark, sans nav (Impact, AI, Career, Education & skills, Certifications, Contact), camel pill; nav wraps onto its own rows under 62rem.",
+      "description": "Sticky 4rem paper bar: Cinzel name mark, sans nav (Impact, AI, Career, Education & skills, Certifications, Contact) and the round theme toggle; no Email button in the header. Under 62rem with JavaScript the nav collapses into the Menu button (see Menu Button and Panel); without JavaScript the links wrap in rows beneath.",
       "html": "<header class=\"ds-header\"><a class=\"ds-brand\" href=\"#\">John Cardozo</a><nav><ul><li><a href=\"#\">Impact</a></li><li><a href=\"#\">AI</a></li><li><a href=\"#\">Career</a></li><li><a href=\"#\">Education &amp; skills</a></li><li><a href=\"#\">Certifications</a></li><li><a href=\"#\">Contact</a></li></ul></nav></header>",
-      "css": ".ds-header { display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; min-height: 4rem; padding: 0 2rem; background: #f9f0ec; border-bottom: 1px solid #e2d3ca; } .ds-brand { font-family: Cinzel, Georgia, serif; font-size: 1.05rem; letter-spacing: .14em; text-transform: uppercase; color: #1e2026; text-decoration: none; } .ds-header ul { display: flex; gap: 2rem; list-style: none; margin: 0; padding: 0; } .ds-header nav a { font-family: 'Nunito Sans', system-ui, sans-serif; font-size: .92rem; font-weight: 600; color: #593f36; text-decoration: none; padding: .5rem 0; display: inline-block; } .ds-header nav a:hover { color: #1e2026; } .ds-header a:focus-visible { outline: 3px solid #85592f; outline-offset: 3px; }"
+      "css": ".ds-header { display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; min-height: 4rem; padding: 0 2rem; background: #f9f0ec; border-bottom: 1px solid #e2d3ca; } .ds-brand { font-family: Cinzel, Georgia, serif; font-size: 1.05rem; letter-spacing: .14em; text-transform: uppercase; color: #1e2026; text-decoration: none; white-space: nowrap; } .ds-header ul { display: flex; gap: 2rem; list-style: none; margin: 0; padding: 0; } .ds-header nav a { font-family: 'Nunito Sans', system-ui, sans-serif; font-size: .92rem; font-weight: 600; letter-spacing: .02em; color: #593f36; text-decoration: none; padding: .5rem 0; display: inline-block; } .ds-header nav a:hover { color: #1e2026; } .ds-header a:focus-visible { outline: 3px solid #85592f; outline-offset: 3px; }"
     },
     {
-      "name": "Figure Tab",
+      "name": "Menu Button and Panel",
+      "kind": "button",
+      "refersTo": "header",
+      "description": "Under 62rem when JavaScript runs: a 2.4rem outline pill Menu button with a CSS chevron that flips when open, opening a full-width paper panel under the header with Cinzel uppercase links (1.05rem, .12em) ruled between; panel drops in over .22s.",
+      "html": "<div class=\"ds-menu\"><button class=\"ds-menu-toggle\" type=\"button\" aria-expanded=\"true\">Menu</button><nav class=\"ds-menu-panel\"><ul><li><a href=\"#\">Impact</a></li><li><a href=\"#\">AI</a></li><li><a href=\"#\">Career</a></li></ul></nav></div>",
+      "css": ".ds-menu { position: relative; background: #f9f0ec; padding: .8rem 1.25rem 0; } .ds-menu-toggle { display: inline-flex; align-items: center; gap: .55rem; height: 2.4rem; padding: 0 1rem; background: none; border: 1px solid #e2d3ca; border-radius: 999px; color: #1e2026; font-family: 'Nunito Sans', system-ui, sans-serif; font-size: .88rem; font-weight: 700; letter-spacing: .02em; cursor: pointer; transition: border-color .2s; } .ds-menu-toggle:hover { border-color: #593f36; } .ds-menu-toggle::after { content: ''; width: .45rem; height: .45rem; border-right: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: translateY(1px) rotate(-135deg); transition: transform .25s cubic-bezier(0.16, 1, 0.3, 1); } .ds-menu-panel { margin: .8rem -1.25rem 0; background: #f9f0ec; border-top: 1px solid #e2d3ca; border-bottom: 1px solid #e2d3ca; } .ds-menu-panel ul { list-style: none; margin: 0; padding: .25rem 1.25rem 1.5rem; } .ds-menu-panel li { border-bottom: 1px solid #e2d3ca; } .ds-menu-panel li:last-child { border-bottom: 0; } .ds-menu-panel a { display: block; padding: 1rem 0; font-family: Cinzel, Georgia, serif; font-weight: 400; font-size: 1.05rem; letter-spacing: .12em; text-transform: uppercase; color: #1e2026; text-decoration: none; } .ds-menu-panel a:hover { color: #85592f; }"
+    },
+    {
+      "name": "Figure",
       "kind": "custom",
       "refersTo": "figure",
-      "description": "Giant Cinzel numeral with label and hint; a 3px camel underline scales in on hover or selection and opens an evidence panel.",
-      "html": "<button class=\"ds-figure\" type=\"button\" aria-selected=\"true\"><span class=\"ds-num\">30+</span><span class=\"ds-label\">Years of practice</span><span class=\"ds-hint\">See the career</span></button>",
-      "css": ".ds-figure { position: relative; background: #593f36; border: 0; border-bottom: 1px solid #7d6056; padding: 1rem 1rem 1.5rem; text-align: left; color: #f9f0ec; font: inherit; cursor: pointer; } .ds-figure::after { content: ''; position: absolute; left: 0; right: 0; bottom: -1px; height: 3px; background: #dcc0a0; transform: scaleX(0); transform-origin: left; transition: transform .5s cubic-bezier(0.16, 1, 0.3, 1); } .ds-figure[aria-selected='true']::after, .ds-figure:hover::after { transform: scaleX(1); } .ds-figure:focus-visible { outline: 3px solid #dcc0a0; outline-offset: 3px; } .ds-num { display: block; font-family: Cinzel, Georgia, serif; font-weight: 400; font-size: 4.5rem; line-height: 1; color: #dcc0a0; font-variant-numeric: lining-nums tabular-nums; } .ds-label { display: block; margin-top: .9rem; font-family: 'Nunito Sans', system-ui, sans-serif; font-size: 1rem; font-weight: 600; } .ds-hint { display: block; margin-top: .3rem; font-family: 'Nunito Sans', system-ui, sans-serif; font-size: .85rem; color: #d9c8bf; }"
+      "description": "Static (non-interactive) figure: giant Cinzel numeral in the band's --big, a 600 label, a soft hint, closed by a hairline. Two labelled rows on the cocoa band, Software development (up to 4.75rem) and Teaching (up to 3.5rem); both count up once on scroll.",
+      "html": "<div class=\"ds-figures\"><p class=\"ds-row-label\">Software development</p><div class=\"ds-figure\"><span class=\"ds-num\">30+</span><span class=\"ds-label\">Years building software</span><span class=\"ds-hint\">Since 1996</span></div></div>",
+      "css": ".ds-figures { background: #593f36; padding: 1.5rem; color: #f9f0ec; } .ds-row-label { margin: 0 0 1.5rem; font-family: Cinzel, Georgia, serif; font-weight: 400; font-size: 1rem; letter-spacing: .1em; text-transform: uppercase; color: #dcc0a0; } .ds-figure { max-width: 14rem; border-bottom: 1px solid #7d6056; padding: 0 0 1.5rem; text-align: left; color: #f9f0ec; } .ds-num { display: block; font-family: Cinzel, Georgia, serif; font-weight: 400; font-size: 4.75rem; line-height: 1; letter-spacing: -0.01em; white-space: nowrap; color: #dcc0a0; font-variant-numeric: lining-nums tabular-nums; } .ds-label { display: block; margin-top: .9rem; font-family: 'Nunito Sans', system-ui, sans-serif; font-size: 1rem; font-weight: 600; line-height: 1.35; } .ds-hint { display: block; margin-top: .3rem; font-family: 'Nunito Sans', system-ui, sans-serif; font-size: .85rem; color: #d9c8bf; }"
     },
     {
       "name": "Ledger Entry",
@@ -323,15 +340,15 @@
       "refersTo": "entry",
       "description": "Career row: hanging date column, serif title, italic accent organisation, bullets, hairline below.",
       "html": "<article class=\"ds-entry\"><div class=\"ds-when\">2004 to present</div><div><h3>Professor and Engineering Lead</h3><p class=\"ds-org\">Organisation name</p><ul><li>One achievement stated as an outcome.</li><li>A second, with a number.</li></ul></div></article>",
-      "css": ".ds-entry { display: grid; grid-template-columns: 11rem minmax(0, 1fr); column-gap: 2rem; padding: 2rem 0; border-bottom: 1px solid #e2d3ca; color: #1e2026; background: #f9f0ec; font-family: 'Noto Serif', Georgia, serif; line-height: 1.7; } .ds-when { font-family: 'Nunito Sans', system-ui, sans-serif; font-size: .9rem; font-weight: 600; color: #593f36; padding-top: .4rem; font-variant-numeric: tabular-nums; } .ds-entry h3 { font-size: 1.35rem; line-height: 1.3; font-weight: 600; margin: 0; } .ds-org { margin: .15rem 0 .9rem; color: #85592f; font-style: italic; } .ds-entry ul { margin: 0; padding-left: 1.1rem; max-width: 66ch; } .ds-entry li::marker { color: #85592f; }"
+      "css": ".ds-entry { display: grid; grid-template-columns: 11rem minmax(0, 1fr); column-gap: 2rem; padding: 2rem 0; border-bottom: 1px solid #e2d3ca; color: #1e2026; background: #f9f0ec; font-family: 'Noto Serif', Georgia, serif; line-height: 1.7; } .ds-when { font-family: 'Nunito Sans', system-ui, sans-serif; font-size: .9rem; font-weight: 600; color: #593f36; padding-top: .4rem; line-height: 1.5; font-variant-numeric: tabular-nums; } .ds-entry h3 { font-size: 1.35rem; line-height: 1.3; font-weight: 600; margin: 0; } .ds-org { margin: .15rem 0 .9rem; color: #85592f; font-style: italic; } .ds-entry ul { margin: 0; padding-left: 1.1rem; max-width: 66ch; } .ds-entry li::marker { color: #85592f; }"
     },
     {
-      "name": "AI Practice Ledger",
-      "kind": "custom",
-      "refersTo": "entry",
-      "description": "Lead statement over ruled rows: Cinzel capital label in the 11rem hanging column, serif heading and soft paragraph.",
-      "html": "<ul class=\"ds-practice\"><li><span class=\"ds-label\">Claude Code</span><div><strong>Agentic coding in daily production work.</strong><p>Implementation, refactoring, debugging and review inside real repositories.</p></div></li><li><span class=\"ds-label\">Agents and MCP</span><div><strong>Agents and Model Context Protocol.</strong><p>Tools that reach the context a real task depends on.</p></div></li></ul>",
-      "css": ".ds-practice { list-style: none; margin: 0; padding: 0; max-width: 62rem; background: #f9f0ec; color: #1e2026; font-family: 'Noto Serif', Georgia, serif; line-height: 1.7; } .ds-practice li { display: grid; grid-template-columns: 11rem minmax(0, 1fr); column-gap: 2rem; padding: 1.5rem 0; border-top: 1px solid #e2d3ca; } .ds-practice li:last-child { border-bottom: 1px solid #e2d3ca; } .ds-label { font-family: Cinzel, Georgia, serif; font-size: 1rem; letter-spacing: .08em; text-transform: uppercase; color: #85592f; padding-top: .2rem; } .ds-practice strong { font-size: 1.2rem; font-weight: 600; } .ds-practice p { margin: .3rem 0 0; color: #593f36; max-width: 66ch; }"
+      "name": "AI Card",
+      "kind": "card",
+      "refersTo": "ai-card",
+      "description": "One of four cards in a 2-column grid (1 column under 40rem, max 62rem): 12px radius, 1px band-rule border, 4% foreground tint. Header row pairs a 1.5rem stroke icon with a Cinzel caps label in the accent; then a 600 serif title and a soft description.",
+      "html": "<article class=\"ds-ai-card\"><h3><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 17l6-6-6-6M12 19h8\"/></svg>Claude Code</h3><p class=\"ds-ai-title\">Agentic coding in daily production work.</p><p>Implementation, refactoring, debugging and review inside real repositories.</p></article>",
+      "css": ".ds-ai-card { max-width: 30rem; padding: 1.75rem; border: 1px solid #e2d3ca; border-radius: 12px; background: color-mix(in srgb, #1e2026 4%, transparent); color: #1e2026; font-family: 'Noto Serif', Georgia, serif; line-height: 1.7; } .ds-ai-card h3 { display: flex; align-items: center; gap: .75rem; margin: 0 0 1rem; font-family: Cinzel, Georgia, serif; font-weight: 400; font-size: 1rem; letter-spacing: .08em; text-transform: uppercase; line-height: 1.4; color: #85592f; } .ds-ai-card h3 svg { width: 1.5rem; height: 1.5rem; flex: none; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; } .ds-ai-title { margin: 0; font-size: 1.15rem; font-weight: 600; line-height: 1.4; } .ds-ai-card p { margin: .4rem 0 0; color: #593f36; max-width: 66ch; } .ds-ai-card .ds-ai-title + p { margin-top: .5rem; }"
     },
     {
       "name": "Portrait",
@@ -345,7 +362,7 @@
       "name": "Certification Card",
       "kind": "card",
       "refersTo": "cert-card",
-      "description": "Compact horizontal credential card on the midnight band: 2.75rem single-colour logo at left, vendor label, serif title, type pill and date, Verify link; lifts 2px with a camel border on hover.",
+      "description": "Compact horizontal credential card on the midnight band: 2.75rem single-colour logo mask at left, vendor label, serif title (1rem), type pill and date, Verify link; featured cards differ only by a diagonal gradient and camel-mixed border. Grid spans 4 (6 tablet, 12 phone); lifts 2px with a camel border on hover.",
       "html": "<article class=\"ds-cert\"><span class=\"ds-logo\"></span><div class=\"ds-body\"><p class=\"ds-vendor\">Google</p><h4>Certified Partner Specialist: Gemini Agent Development</h4><p class=\"ds-meta\"><span class=\"ds-type\">Certification</span>Sep 2026 · valid to Mar 2027</p></div><a class=\"ds-verify\" href=\"#\">Verify credential</a></article>",
       "css": ".ds-cert { display: grid; grid-template-columns: 2.75rem minmax(0, 1fr); grid-template-areas: 'logo body' 'logo verify'; column-gap: 1rem; row-gap: .35rem; align-items: start; width: 22rem; padding: 1rem 1.1rem; background: #272a32; border: 1px solid #3a3b42; border-radius: 6px; color: #f9f0ec; transition: transform .35s cubic-bezier(0.16, 1, 0.3, 1), border-color .25s, background-color .25s, box-shadow .35s cubic-bezier(0.16, 1, 0.3, 1); } .ds-cert:hover { transform: translateY(-2px); border-color: #ac8054; background: #2e323b; box-shadow: 0 18px 28px -18px rgba(0, 0, 0, .6); } .ds-cert:focus-within { border-color: #ac8054; } .ds-logo { grid-area: logo; width: 2.75rem; height: 2.75rem; margin-top: .15rem; background: #c9bdb6; border-radius: 50%; transition: background-color .25s; } .ds-cert:hover .ds-logo { background: #ac8054; } .ds-body { grid-area: body; } .ds-vendor { margin: 0 0 .15rem; font-family: 'Nunito Sans', system-ui, sans-serif; font-size: .72rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: #c9bdb6; } .ds-cert h4 { margin: 0; font-family: 'Noto Serif', Georgia, serif; font-size: 1rem; line-height: 1.3; font-weight: 600; } .ds-meta { margin: .55rem 0 0; display: flex; flex-wrap: wrap; align-items: center; gap: .3rem .55rem; font-family: 'Nunito Sans', system-ui, sans-serif; font-size: .8rem; color: #c9bdb6; } .ds-type { padding: .05rem .5rem; border-radius: 999px; background: #ac8054; color: #1e2026; font-weight: 600; font-size: .72rem; } .ds-verify { grid-area: verify; justify-self: start; font-family: 'Nunito Sans', system-ui, sans-serif; font-weight: 700; font-size: .82rem; color: #dcc0a0; text-decoration: none; border-bottom: 1px solid rgba(220, 192, 160, .5); padding-bottom: .1rem; } .ds-verify:hover { color: #f9f0ec; border-bottom-color: #f9f0ec; } .ds-verify:focus-visible { outline: 3px solid #dcc0a0; outline-offset: 3px; }"
     },
@@ -353,23 +370,74 @@
       "name": "Organisation Logo Tile",
       "kind": "custom",
       "refersTo": "org-logo",
-      "description": "White 3.25rem rounded tile with hairline border leading a career or education entry; monogram fallback in Cinzel; 1.9rem client mark inline on EPAM roles.",
+      "description": "White 3.25rem rounded tile with hairline border leading a career, education or timeline entry (2.5rem in earlier-career, 2.25rem in timeline and programs table); monogram fallback in Cinzel; 1.9rem client mark inline on EPAM roles.",
       "html": "<div class=\"ds-head\"><span class=\"ds-logo-tile ds-mono\" aria-hidden=\"true\">UST</span><div><h3>Professor &amp; Researcher</h3><p class=\"ds-org\"><span class=\"ds-client\"><span class=\"ds-mark\"></span>GoodRx</span> <span>· via EPAM Systems</span></p></div></div>",
       "css": ".ds-head { display: flex; align-items: center; gap: 1rem; background: #f1e4dd; padding: 1rem; font-family: 'Noto Serif', Georgia, serif; color: #1e2026; } .ds-head h3 { margin: 0; font-size: 1.35rem; line-height: 1.3; font-weight: 600; } .ds-logo-tile { display: grid; place-items: center; flex: none; width: 3.25rem; height: 3.25rem; border-radius: 8px; background: #fff; border: 1px solid #e2d3ca; } .ds-mono { background: color-mix(in srgb, #85592f 16%, #f1e4dd); color: #1e2026; font-family: Cinzel, Georgia, serif; font-size: .82rem; letter-spacing: .06em; } .ds-org { margin: .15rem 0 0; color: #85592f; font-style: italic; } .ds-client { display: inline-flex; align-items: center; gap: .45rem; vertical-align: middle; } .ds-mark { width: 1.9rem; height: 1.9rem; border-radius: 4px; background: #fff; border: 1px solid #e2d3ca; display: inline-block; }"
+    },
+    {
+      "name": "Education Card",
+      "kind": "card",
+      "refersTo": "entry",
+      "description": "Education entry as a card: 12px radius, 1px band-rule border, 4% foreground tint, 1rem apart; 3.25rem organisation logo tile at left, 600 serif title, italic accent institution, sans year, soft description.",
+      "html": "<article class=\"ds-edu\"><span class=\"ds-tile\"></span><div><h3>Master of Science in Computer Science</h3><p class=\"ds-org\">Institution name</p><span class=\"ds-yr\">2010 to 2012</span><p>One-line description of the programme.</p></div></article>",
+      "css": ".ds-edu { display: grid; grid-template-columns: 3.25rem minmax(0, 1fr); column-gap: 1.1rem; max-width: 36rem; margin: 0 0 1rem; padding: 1.5rem; border: 1px solid #e2d3ca; border-radius: 12px; background: color-mix(in srgb, #1e2026 4%, transparent); color: #1e2026; font-family: 'Noto Serif', Georgia, serif; line-height: 1.7; } .ds-tile { width: 3.25rem; height: 3.25rem; border-radius: 8px; background: #fff; border: 1px solid #e2d3ca; } .ds-edu h3 { font-size: 1.2rem; font-weight: 600; margin: 0; line-height: 1.35; } .ds-edu .ds-org { margin: .15rem 0 .35rem; color: #85592f; font-style: italic; } .ds-yr { font-family: 'Nunito Sans', system-ui, sans-serif; font-size: .88rem; font-weight: 600; color: #593f36; } .ds-edu p { margin: .35rem 0 0; color: #593f36; max-width: 66ch; font-size: 1rem; }"
+    },
+    {
+      "name": "Languages Line",
+      "kind": "custom",
+      "refersTo": "skills",
+      "description": "Skills definition-list row for languages: a drawn inline-SVG UK flag (1.5rem by .75rem, 2px radius, 1px hairline ring) beside English C1 (EPAM internal assessment), and Spanish native with its own drawn flag.",
+      "html": "<dl class=\"ds-skills\"><dt>Languages</dt><dd class=\"ds-langs\"><span class=\"ds-lang\"><svg class=\"ds-flag\" viewBox=\"0 0 60 30\" aria-hidden=\"true\"><rect width=\"60\" height=\"30\" fill=\"#012169\"/><path d=\"M0 0l60 30M60 0L0 30\" stroke=\"#fff\" stroke-width=\"6\"/><path d=\"M30 0v30M0 15h60\" stroke=\"#c8102e\" stroke-width=\"6\"/></svg>English, C1 (EPAM internal assessment)</span><span class=\"ds-lang\">Spanish, native</span></dd></dl>",
+      "css": ".ds-skills { margin: 0; background: #f9f0ec; padding: 1rem; color: #1e2026; font-family: 'Noto Serif', Georgia, serif; line-height: 1.7; } .ds-skills dt { font-family: 'Nunito Sans', system-ui, sans-serif; font-size: .9rem; font-weight: 700; color: #85592f; letter-spacing: .02em; } .ds-skills dd { margin: .3rem 0 0; } .ds-langs { display: grid; gap: .45rem; } .ds-lang { display: inline-flex; align-items: center; gap: .6rem; } .ds-flag { width: 1.5rem; height: .75rem; flex: none; border-radius: 2px; box-shadow: 0 0 0 1px #e2d3ca; }"
+    },
+    {
+      "name": "Archive Disclosure",
+      "kind": "custom",
+      "refersTo": "archive",
+      "description": "Native details/summary used for The early years, All programs and Timeline; all start collapsed. Cinzel caps summary in the accent between two hairlines, a CSS-border chevron that rotates when open, a right-aligned sans hint (Click to expand / Click to collapse, drawn in CSS, hidden from screen readers) and a count. No JavaScript; prints open.",
+      "html": "<details class=\"ds-archive\"><summary>The early years<small>4 roles</small></summary><p>Collapsed content stays in the HTML.</p></details>",
+      "css": ".ds-archive { max-width: 60rem; margin-top: 1.25rem; background: #f9f0ec; color: #1e2026; } .ds-archive summary { display: flex; flex-wrap: wrap; align-items: baseline; gap: 1rem; row-gap: .2rem; cursor: pointer; list-style: none; padding: .9rem 0; border-top: 1px solid #e2d3ca; border-bottom: 1px solid #e2d3ca; font-family: Cinzel, Georgia, serif; letter-spacing: .08em; text-transform: uppercase; font-size: .95rem; color: #85592f; } .ds-archive summary::-webkit-details-marker { display: none; } .ds-archive summary::before { content: ''; flex: none; align-self: center; width: .55rem; height: .55rem; border-right: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: rotate(-45deg); transition: transform .3s cubic-bezier(0.16, 1, 0.3, 1); } .ds-archive[open] summary::before { transform: rotate(45deg); } .ds-archive summary::after { order: 1; margin-left: auto; content: 'Click to expand'; font-family: 'Nunito Sans', system-ui, sans-serif; font-size: .8rem; font-weight: 600; color: #85592f; text-transform: none; letter-spacing: 0; } .ds-archive[open] summary::after { content: 'Click to collapse'; } .ds-archive summary small { order: 2; margin-left: 1rem; font-family: 'Nunito Sans', system-ui, sans-serif; text-transform: none; letter-spacing: 0; font-size: .85rem; color: #593f36; } .ds-archive summary:hover { color: #1e2026; } .ds-archive summary:focus-visible { outline: 2px solid #85592f; outline-offset: 4px; }"
+    },
+    {
+      "name": "Teaching Band",
+      "kind": "custom",
+      "refersTo": "figure",
+      "description": "Cocoa band: a three-column figures row in the Cinzel numeral style, a ruled What I taught list (name with one-line example, proportional rounded bar, course count), and an All programs table (university with logo tile, program, semesters, subjects, courses) that collapses to bordered 10px-radius cards below 50rem.",
+      "html": "<div class=\"ds-teach\"><dl class=\"ds-tfigs\"><div><dt>Universities</dt><dd>6</dd></div></dl><ul class=\"ds-topics\"><li><span class=\"ds-t-name\">Software engineering<small>Design, testing, delivery</small></span><span class=\"ds-t-bar\"><span style=\"--p:41%\"></span></span><span class=\"ds-t-val\">49</span></li></ul><table class=\"ds-progs\"><thead><tr><th>University</th><th>Program</th><th>Semesters</th><th>Subjects</th><th>Courses</th></tr></thead><tbody><tr><td class=\"ds-uni\">University name</td><td>Program name</td><td>2010 to 2014</td><td>Subjects</td><td class=\"n\">12</td></tr></tbody></table></div>",
+      "css": ".ds-teach { background: #593f36; color: #f9f0ec; padding: 1.5rem; font-family: 'Noto Serif', Georgia, serif; } .ds-tfigs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem 2.5rem; margin: 0; } .ds-tfigs > div { display: flex; flex-direction: column; border-bottom: 1px solid #7d6056; padding-bottom: 1.1rem; } .ds-tfigs dt { order: 2; font-family: 'Nunito Sans', system-ui, sans-serif; font-weight: 600; font-size: .95rem; margin-top: .5rem; } .ds-tfigs dd { margin: 0; font-family: Cinzel, Georgia, serif; font-size: 3.5rem; line-height: 1; color: #dcc0a0; font-variant-numeric: lining-nums tabular-nums; } .ds-topics { list-style: none; margin: 2rem 0; padding: 0; } .ds-topics li { display: grid; grid-template-columns: minmax(0, 22rem) minmax(0, 1fr) 3rem; gap: 1rem; align-items: center; padding: .8rem 0; border-top: 1px solid #7d6056; } .ds-t-name { font-family: 'Nunito Sans', system-ui, sans-serif; font-weight: 600; font-size: 1rem; line-height: 1.4; } .ds-t-name small { display: block; font-weight: 400; font-size: .82rem; color: #d9c8bf; margin-top: .15rem; } .ds-t-bar { display: block; height: .85rem; background: color-mix(in srgb, #7d6056 60%, transparent); border-radius: 999px; overflow: hidden; } .ds-t-bar > span { display: block; height: 100%; width: var(--p); background: #dcc0a0; border-radius: 999px; } .ds-t-val { font-family: Cinzel, Georgia, serif; font-size: 1.5rem; color: #dcc0a0; text-align: right; font-variant-numeric: lining-nums tabular-nums; } .ds-progs { width: 100%; border-collapse: collapse; font-family: 'Nunito Sans', system-ui, sans-serif; font-size: .92rem; line-height: 1.5; } .ds-progs th { text-align: left; font-weight: 700; font-size: .78rem; letter-spacing: .08em; text-transform: uppercase; color: #d9c8bf; padding: .6rem .9rem .6rem 0; border-bottom: 2px solid #7d6056; } .ds-progs td { vertical-align: top; padding: .9rem .9rem .9rem 0; border-bottom: 1px solid #7d6056; } .ds-progs th:last-child { text-align: right; padding-right: 0; } .ds-progs td.n { text-align: right; padding-right: 0; font-family: Cinzel, Georgia, serif; font-size: 1.15rem; color: #dcc0a0; font-variant-numeric: lining-nums tabular-nums; } .ds-uni { font-weight: 600; }"
+    },
+    {
+      "name": "Life Timeline",
+      "kind": "custom",
+      "refersTo": "timeline",
+      "description": "The long view: paper band (ink on ivory, ivory on ink following the theme). One row per organisation with a logo tile, a shared 1996 to 2026 axis with five-year gridlines, and three CSS-only bar styles: solid pill for engineering, hatched pill for teaching, outlined pill for program director; mixed rows stack two half-height bars. On phones the track drops under the name and the axis hides.",
+      "html": "<div class=\"ds-life\"><p class=\"ds-legend\"><span class=\"ds-k ds-k--e\"></span>Engineering<span class=\"ds-k ds-k--t\"></span>Teaching<span class=\"ds-k ds-k--d\"></span>Program director</p><ul class=\"ds-lanes\"><li><span class=\"ds-lane-name\"><span class=\"ds-lane-tile\"></span>Organisation<small>Role</small></span><span class=\"ds-track\"><span class=\"ds-bar ds-bar--e\" style=\"--s:4;--w:10\"></span></span></li><li><span class=\"ds-lane-name\"><span class=\"ds-lane-tile\"></span>University<small>Role</small></span><span class=\"ds-track\"><span class=\"ds-bar ds-bar--t ds-up\" style=\"--s:8;--w:12\"></span><span class=\"ds-bar ds-bar--d ds-dn\" style=\"--s:12;--w:8\"></span></span></li></ul></div>",
+      "css": ".ds-life { --big: #1e2026; --n: 28; --lab: 19rem; --rule: #e2d3ca; background: #f9f0ec; color: #1e2026; padding: 1.5rem; font-family: 'Nunito Sans', system-ui, sans-serif; } .ds-legend { display: flex; align-items: center; gap: .5rem; margin: 0 0 .75rem; font-size: .85rem; color: #593f36; } .ds-k { display: inline-block; width: 1.6rem; height: .6rem; border-radius: 999px; } .ds-k--e { background: var(--big); } .ds-k--t { background: repeating-linear-gradient(135deg, var(--big) 0 2px, transparent 2px 5px); box-shadow: inset 0 0 0 1.5px var(--big); margin-left: .9rem; } .ds-k--d { background: transparent; box-shadow: inset 0 0 0 2px var(--big); margin-left: .9rem; } .ds-lanes { list-style: none; margin: 0; padding: 0; } .ds-lanes li { display: grid; grid-template-columns: var(--lab) 1fr; align-items: center; padding: .3rem 0; border-top: 1px solid var(--rule); } .ds-lane-name { display: flex; align-items: center; gap: .75rem; font-size: .95rem; font-weight: 600; line-height: 1.4; padding-right: 1rem; } .ds-lane-name small { display: block; font-weight: 400; font-size: .8rem; color: #593f36; } .ds-lane-tile { width: 2.25rem; height: 2.25rem; border-radius: 6px; background: #fff; border: 1px solid var(--rule); flex: none; } .ds-track { position: relative; height: 1.1rem; } .ds-bar { position: absolute; top: .2rem; bottom: .2rem; left: calc(var(--s) / var(--n) * 100%); width: calc(var(--w) / var(--n) * 100%); min-width: .4rem; border-radius: 999px; } .ds-bar--e { background: var(--big); } .ds-bar--t { background: repeating-linear-gradient(135deg, var(--big) 0 2px, transparent 2px 5px); box-shadow: inset 0 0 0 1.5px var(--big); } .ds-bar--d { background: transparent; box-shadow: inset 0 0 0 2px var(--big); } .ds-bar--d::after { content: ''; position: absolute; inset: 3px; background: var(--big); border-radius: inherit; opacity: .28; } .ds-bar.ds-up { top: .02rem; bottom: auto; height: .5rem; } .ds-bar.ds-dn { top: auto; bottom: .02rem; height: .5rem; }"
+    },
+    {
+      "name": "Contact Link Row",
+      "kind": "custom",
+      "refersTo": "contact-link",
+      "description": "Row in the Contact band's right-hand ruled list (the band is two columns, stacked under 62rem): a whole-row link with a 2.75rem round stroke icon in the accent (envelope, LinkedIn, GitHub, ORCID iD, graduation cap), a 700 sans label and a soft handle beneath. Email is the lead row with a camel-tinted icon. Hover turns the label accent and tints the icon.",
+      "html": "<ul class=\"ds-contact-list\"><li><a class=\"ds-contact-link ds-contact-link--lead\" href=\"#\"><span class=\"ds-cl-icon\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><rect x=\"3\" y=\"5\" width=\"18\" height=\"14\" rx=\"2\"/><path d=\"M3 7l9 6 9-6\"/></svg></span><span class=\"ds-cl-text\"><span class=\"ds-cl-name\">Email</span><span class=\"ds-cl-sub\">johncardozo@gmail.com</span></span></a></li></ul>",
+      "css": ".ds-contact-list { list-style: none; margin: 0; padding: 1.5rem; background: #593f36; --rule: #7d6056; --accent: #dcc0a0; --soft: #d9c8bf; } .ds-contact-list li { border-top: 1px solid var(--rule); } .ds-contact-list li:last-child { border-bottom: 1px solid var(--rule); } .ds-contact-link { display: flex; align-items: center; gap: 1.1rem; padding: 1.05rem 0; text-decoration: none; color: #f9f0ec; transition: color .2s; } .ds-cl-icon { display: grid; place-items: center; width: 2.75rem; height: 2.75rem; flex: none; border: 1px solid var(--rule); border-radius: 50%; color: var(--accent); transition: border-color .2s, background-color .2s; } .ds-cl-icon svg { width: 1.2rem; height: 1.2rem; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; } .ds-cl-text { display: grid; min-width: 0; } .ds-cl-name { font-family: 'Nunito Sans', system-ui, sans-serif; font-weight: 700; font-size: 1.05rem; line-height: 1.3; overflow-wrap: anywhere; } .ds-cl-sub { font-family: 'Nunito Sans', system-ui, sans-serif; font-size: .88rem; color: var(--soft); } .ds-contact-link--lead .ds-cl-icon { background: color-mix(in srgb, var(--accent) 18%, transparent); border-color: var(--accent); } .ds-contact-link:hover .ds-cl-icon { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 18%, transparent); } .ds-contact-link:hover .ds-cl-name { color: var(--accent); } .ds-contact-link:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }"
     }
   ],
   "narrative": {
     "northStar": "The Figures Ledger",
-    "overview": "The numbers are the structure. The page is a stack of full-bleed bands, paper hero, cocoa figures, paper AI, deep career, paper education, midnight certifications and cocoa contact, and a row of four giant camel numerals (30+ years, computed from 1996 by script; 300+ students, 10+ theses, ~250 tickets) sits near its head; each numeral is a tab that opens the evidence behind it. An \"Engineering with AI\" band states the daily AI practice as a lead sentence over a four-row ledger, a hanging-label ledger carries the career on the slightly deeper \"deep\" band, and a paper band holds education and skills. A midnight \"cert\" band then lays the certifications out as a grid of cards, the one place the system uses boxes. Typography and numbers carry every image-like job; the only picture is one portrait in a hairline camel frame, plus single-colour vendor marks inside the certification cards and small white organisation logo tiles on career and education rows.\n\nThe personality is calm, literate and exact: readability first, elegance from proportion and a stately inscriptional display face, professionalism from consistency. Bands change ground, never form: every band shares one 80rem wrap, one gutter, one hairline vocabulary. Motion is a one-second upward \"rise\" on the hero, a camel underline that scales in under a figure, and colour transitions on interaction.\n\nThe build refuses the sidebar CV, the icon-card portfolio, and a split hero with a badge row.",
+    "overview": "The numbers are the structure. The page is a stack of full-bleed bands, paper hero, cocoa figures, paper AI, deep career, paper education, midnight certifications, a cocoa teaching band, a paper \"long view\" timeline and cocoa contact, and two static rows of four giant camel numerals (software development: years computed from 1996 by script, organizations, tickets, AI credentials; teaching: universities, courses, ~2,400 students (estimated), theses) sit near its head and count up once. An \"Engineering with AI\" band states the daily AI practice as a lead sentence over a 2 by 2 grid of cards, a hanging-label ledger carries the career on the slightly deeper \"deep\" band, and a paper band holds education cards and skills with drawn flags. A midnight \"cert\" band then lays the certifications out as a grid of cards, the system's signature boxes alongside the AI and education cards. Typography and numbers carry every image-like job; the only picture is one portrait in a hairline camel frame, plus single-colour vendor marks, small drawn flags and stroke icons, inside the certification cards and small white organisation logo tiles on career and education rows.\n\nThe personality is calm, literate and exact: readability first, elegance from proportion and a stately inscriptional display face, professionalism from consistency. Bands change ground, never form: every band shares one 80rem wrap, one gutter, one hairline vocabulary. Motion is a one-second upward \"rise\" on the hero, a count-up on the figures, and colour transitions on interaction.\n\nThe build refuses the sidebar CV, a portfolio built only of icon cards, and a split hero with a badge row.",
     "keyCharacteristics": [
-      "Alternating full-bleed bands: paper hero (ivory or #16181d), cocoa figures, paper \"Engineering with AI\", deep career (#f1e4dd or #2b211f), paper education and skills, midnight certifications (#1e2026 light, #2b211f dark), cocoa contact.",
-      "Four giant Cinzel numerals as tabs; the selected one is underlined in 3px camel.",
-      "A sticky 4rem theme-aware paper header: name mark, section nav (Impact, AI, Career, Education & skills, Certifications, Contact), camel Email pill, round theme toggle; under 62rem the nav wraps onto its own full-width rows beneath the brand (no horizontal scrolling).",
+      "Alternating full-bleed bands: paper hero (ivory or #16181d), cocoa figures, paper \"Engineering with AI\", deep career (#f1e4dd or #2b211f), paper education and skills, midnight certifications (#1e2026 light, #2b211f dark), cocoa teaching, paper timeline, cocoa contact.",
+      "Two static rows of four giant Cinzel numerals (Software development, Teaching), each row with a Cinzel caps label; both count up once on scroll.",
+      "A sticky 4rem theme-aware paper header: name mark, section nav, round theme toggle (no header Email button); under 62rem with JavaScript the nav collapses into a Menu pill button and a full-width dropdown panel of Cinzel links.",
       "Hanging 11rem label column on a 2rem gutter, reused by the career ledger, earlier roles and the AI practice ledger (where the label is a Cinzel capital, not a date).",
       "Three voices: Cinzel capitals for statement, figures and section titles; Noto Serif for reading; Nunito Sans for labels.",
       "A 12-column certification card grid of compact horizontal cards (every card spans 4, featured ones differ only by a gradient and camel-mixed border) grouped under AI and agents, Cloud, teaching and agile, and Data; each card carries a 2.75rem single-colour vendor logo at left.",
       "Light and dark token sets: the paper and deep bands, the cert band and the header change; cocoa figures and contact bands stay put in both themes.",
-      "Organisation identity: a white rounded logo tile (3.25rem; 2.5rem in the earlier-career list) leads each career, earlier-career and education entry, with a Cinzel monogram tile when no logo exists; EPAM client roles also carry a 1.9rem inline client mark."
+      "Organisation identity: a white rounded logo tile (3.25rem; 2.5rem in the earlier-career list) leads each career, earlier-career and education entry, with a Cinzel monogram tile when no logo exists; EPAM client roles also carry a 1.9rem inline client mark.",
+      "Hero actions are three matching outline pills with stroke icons (Email me is the tinted lead); the Contact band is two columns, intro left and a ruled list of five icon link rows right.",
+      "Archive disclosures (The early years, All programs, Timeline) are native details with a drawn \"Click to expand / collapse\" hint; the \"long view\" timeline uses solid, hatched and outlined bars on a 1996 to 2026 axis.",
+      "Cards: AI cards (12px radius, 2 by 2) and education cards sit alongside the certification cards; career and skills stay ruled."
     ],
     "rules": [
       {
@@ -399,7 +467,7 @@
       },
       {
         "name": "The Rules-Not-Boxes Rule",
-        "body": "Separation is a hairline or a change of band. The sole exception is the certification card grid, where discrete credentials earn a box; the shadow appears only as a hover response. Career, education, AI and skills stay ruled, never boxed.",
+        "body": "Separation is a hairline or a change of band. Boxes are reserved for discrete, parallel items; certification cards get a hover shadow, AI and education cards a hairline and a faint tint with no shadow. Boxes are reserved for discrete, parallel items: certification cards, AI cards and education cards. Career, skills, contact links and the timeline stay ruled, never boxed.",
         "section": "elevation"
       }
     ],
@@ -414,8 +482,8 @@
       "**Do** honour `prefers-reduced-motion` (all animation and transition disabled)."
     ],
     "donts": [
-      "**Don't** use a sidebar rail, an icon-card grid, or a split hero with a badge row.",
-      "**Don't** wrap career, education, AI or skills entries in cards, shadows or tinted boxes; cards belong to certifications only.",
+      "**Don't** use a sidebar rail, an icon-card grid as the page's structure, or a split hero with a badge row.",
+      "**Don't** wrap career entries, skills or contact links in cards, shadows or tinted boxes; cards belong to certifications, AI items and education entries only.",
       "**Don't** set body prose in Nunito Sans or Cinzel, or dates and labels in the serif.",
       "**Don't** set small text in raw camel (#ac8054) on ivory; it fails contrast.",
       "**Don't** add imagery beyond the portrait, the single-colour vendor marks and the organisation logo tiles; numbers and type are the visuals. Don't put full-colour logos anywhere except white organisation tiles and client marks."

@@ -8,7 +8,7 @@ web
 
 ## Stack
 
-Static HTML/CSS (plus minimal vanilla JS for the theme toggle). No build step. Deployed on GitHub Pages as the user site `johncardozo.github.io` (repo `johncardozo/johncardozo.github.io`, branch `main`). Confirmed by the user.
+Static HTML/CSS plus small vanilla JS (theme toggle, compact Menu on tablet/phone, computed years, figure count-up). The page works without JS (the links wrap in the header). No build step. Deployed on GitHub Pages as the user site `johncardozo.github.io` (repo `johncardozo/johncardozo.github.io`, branch `main`). Confirmed by the user.
 
 ## Users
 
@@ -32,13 +32,14 @@ Read like a CV: scanned quickly on desktop and phone, sometimes printed. English
 - Certifications (from the user's EPAM record and LinkedIn): Google Gemini Agent Development partner specialist and ADK/Antigravity training, OpenAI Cyber Deployment Practitioner, Anthropic Claude 101 and Claude Code 101, EPAM AI Literacy, AWS Educator and Cloud Practitioner (expired), Scrum Fundamentals, DataCamp Python.
 - Light and dark themes, both from the RBI palette; respects `prefers-color-scheme`, with a manual toggle.
 - SEO required: semantic HTML, meta/Open Graph/Twitter tags, JSON-LD Person, sitemap, robots.txt.
-- Analytics: Cloudflare Web Analytics (cookieless). Token supplied later by the user; the beacon snippet is added with a placeholder.
+- Analytics: Cloudflare Web Analytics (cookieless), snippet installed with the user's token. A footer line states the privacy position (no cookies, anonymous counts, theme choice stored locally). Google Search Console is verified by HTML meta tag (keep the tag); the sitemap is submitted.
 - No downloadable PDF (decided).
-- Contact: email and LinkedIn only. No phone number (decided, privacy).
+- Contact: email, LinkedIn, GitHub, ORCID and Google Scholar (Contact band and hero). No phone number (decided, privacy). The header carries no Email button (decided).
 - Title: Senior Software Engineer.
 - Certifications are listed with their real date ranges; expired ones are not presented as current.
-- Roles: ~6 shown in full (GoodRx back to Politécnico Grancolombiano/UCompensar), earlier career compacted, teaching table condensed.
-- Language proficiency stated qualitatively, no percentages.
+- Roles: ~6 shown in full (GoodRx back to Politécnico Grancolombiano/UCompensar), earlier career compacted, 1996 to 1999 roles in a collapsed "early years" archive. Teaching has its own band (numbers, what was taught, all programs table) and a full-career timeline band ("The long view") combining engineering, teaching and program-director years.
+- Page order: hero, work in numbers (two labelled rows: software development, teaching), Career, Education & skills (education as cards), Teaching, The long view timeline, Certifications & training, Engineering with AI (cards), Get in touch.
+- Languages: Spanish native; English C1 (CEFR) per EPAM's internal English assessment, December 2025. It is not an official certificate and must always be worded that way (never presented as TOEFL or iTEP). Shown with drawn flags (Colombia, UK), not emoji.
 
 ## Brand Commitments
 
@@ -68,3 +69,13 @@ WCAG AA contrast minimum in both themes (raw camel #AC8054 is 3.1:1 on ivory, so
 - Studies began 1994, first job 1996, degree (Systems Engineer, Fundación Universitaria San Martín) 2000. Career starts 1996; "Earlier career" lists every role from the user's own CV, including the 1996-2001 webmaster, developer and instructor jobs.
 - AWS Academy Educator: Jul 2020 - Jun 2024; AWS Academy Accredited Educator: 2019 - 2022; AWS Certified Cloud Practitioner: 2020 - 2023 (all expired).
 - No phone number on the site, by the user's decision, even though the CV contains one.
+
+## Facts confirmed by the user (2026-12-18)
+
+- Teaching numbers: 120 courses (counted from the user's teaching table; an unnumbered subject counts as one course), about 20 students per course, so ~2,400 students (always labelled as an estimate); 11 universities (each Santo Tomás campus counts, plus UCompensar where the user was program director); first teaching job 1996 (Digital Portfolio). Program director years: UCompensar Nov 2015 to Oct 2017, Politécnico Oct 2017 to Jan 2019. Director roles count toward institutions and the timeline, not the course totals.
+- Assumption not yet confirmed: the "Santo Tomás - Atenea" AWS course is shown under the Bogotá campus.
+- Logos for defunct employers (Digital Portfolio, Márquez y Trivín, Orion, Boink, Red de Solidaridad, Silex, PB Informática) do not exist; they stay as lettered tiles by the user's decision.
+- The three AWS Academy credentials have Credly links (Certified Educator, Educator, Accredited Educator); the Educator card has no dates yet.
+- Social card (og.jpg): name, title and portrait on the dark ground, no other elements.
+- Photo caption: "Senior Full Stack Engineer & Software Architect, Technical Leader, AI & Cloud, Mentor & Educator".
+- The "Scienti (CvLAC)" link was dropped with the clickable-numbers panels (decided by restructuring); ORCID and Scholar remain.

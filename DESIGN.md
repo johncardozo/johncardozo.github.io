@@ -148,17 +148,17 @@ components:
 
 **Creative North Star: "The Figures Ledger"**
 
-The numbers are the structure. The page is a stack of full-bleed bands, paper hero, cocoa figures, paper AI, deep career, paper education, midnight certifications and cocoa contact, and a row of four giant camel numerals (30+ years, computed from 1996 by script; ~2,400 students (estimated), 10+ theses, ~250 tickets) sits near its head; each numeral is a tab that opens the evidence behind it. An "Engineering with AI" band states the daily AI practice as a lead sentence over a four-row ledger, a hanging-label ledger carries the career on the slightly deeper "deep" band, and a paper band holds education and skills. A midnight "cert" band then lays the certifications out as a grid of cards, the one place the system uses boxes. Typography and numbers carry every image-like job; the only picture is one portrait in a hairline camel frame, plus single-colour vendor marks inside the certification cards and small white organisation logo tiles on career and education rows.
+The numbers are the structure. The page is a stack of full-bleed bands, paper hero, cocoa figures, deep career, paper education, midnight certifications and cocoa contact, and two static rows of four giant camel numerals sit near its head ("Software development": 30+ years computed from 1996 by script, organizations engineered for, tickets delivered, AI credentials; "Teaching": universities, courses, ~2,400 students estimated, theses). A hanging-label ledger carries the career on the slightly deeper "deep" band, and a paper band holds education and skills (education as cards, skills as a ruled list). A cocoa Teaching band, an ivory "long view" timeline band and a midnight "cert" band follow; the certifications are a grid of cards, and an "Engineering with AI" band of four icon cards sits just before the cocoa contact band, which pairs the intro with a ruled list of icon links. Typography and numbers carry every image-like job; the only picture is one portrait in a hairline camel frame, plus single-colour vendor marks inside the certification cards and small white organisation logo tiles on career and education rows.
 
 The personality is calm, literate and exact: readability first, elegance from proportion and a stately inscriptional display face, professionalism from consistency. Bands change ground, never form: every band shares one 80rem wrap, one gutter, one hairline vocabulary. Motion is a one-second upward "rise" on the hero, a camel underline that scales in under a figure, and colour transitions on interaction.
 
-The build refuses the sidebar CV, the icon-card portfolio, and a split hero with a badge row.
+The build refuses the sidebar CV, a portfolio built only of icon cards, and a split hero with a badge row.
 
 **Key Characteristics:**
 - Alternating full-bleed bands: paper hero (ivory or #16181d), cocoa figures, paper "Engineering with AI", deep career (#f1e4dd or #2b211f), paper education and skills, midnight certifications (#1e2026 light, #2b211f dark), cocoa contact.
-- Four giant Cinzel numerals as tabs; the selected one is underlined in 3px camel.
-- A sticky 4rem theme-aware paper header: name mark, section nav (Impact, AI, Career, Education & skills, Certifications, Contact), camel Email pill, round theme toggle; under 62rem the nav wraps onto its own full-width rows beneath the brand (no horizontal scrolling).
-- Hanging 11rem label column on a 2rem gutter, reused by the career ledger, earlier roles and the AI practice ledger (where the label is a Cinzel capital, not a date).
+- Two static rows of four giant Cinzel numerals under small Cinzel row labels; they count up once on scroll.
+- A sticky 4rem theme-aware paper header: name mark, section nav (Impact, Career, Education & skills, Teaching, Timeline, Certifications, AI, Contact) and a round theme toggle; there is no Email button in the header. Under 62rem, when JavaScript runs, the links move into a Menu button and dropdown panel; without JavaScript they wrap onto rows beneath the brand.
+- Hanging 11rem label column on a 2rem gutter, reused by the career ledger and earlier roles.
 - Three voices: Cinzel capitals for statement, figures and section titles; Noto Serif for reading; Nunito Sans for labels.
 - A 12-column certification card grid of compact horizontal cards (every card spans 4, featured ones differ only by a gradient and camel-mixed border) grouped under AI and agents, Cloud, teaching and agile, and Data; each card carries a 2.75rem single-colour vendor logo at left.
 - Organisation identity: a white rounded logo tile (3.25rem; 2.5rem in the earlier-career list) leads each career, earlier-career and education entry, with a Cinzel monogram tile when no logo exists; EPAM client roles also carry a 1.9rem inline client mark.
@@ -169,7 +169,7 @@ The build refuses the sidebar CV, the icon-card portfolio, and a split hero with
 The RBI palette whole: four named colours plus derived tints that exist only because camel is too light for small text.
 
 ### Primary
-- **Warm Camel** (`warm-camel`, #ac8054): the Email pill fill, the giant numerals on midnight, the portrait's hairline frame, selection background, the figure underline, and in dark theme the paper and deep band accent. At 3.1:1 on ivory it is never small text on light ground.
+- **Warm Camel** (`warm-camel`, #ac8054): the hero Email pill's border and tint, the giant numerals, the portrait's hairline frame, the social card outline and selection background. At 3.1:1 on ivory it is never small text on light ground. In dark theme the paper and deep band accent is a slightly lighter camel, #b78b5d (5.1:1 on #2b211f).
 - **Camel Text** (`camel-text`, #85592f): the derived accent on ivory (5.2:1): section titles, organisation lines, practice labels, links, markers and numerals on the light paper band.
 - **Camel Tint** (`camel-tint`, #dcc0a0): the accent on cocoa and midnight (5.5:1 or better): section titles, links, focus rings, numerals on cocoa.
 
@@ -215,23 +215,23 @@ The RBI palette whole: four named colours plus derived tints that exist only bec
 
 ## Layout
 
-Every band is `padding: clamp(4rem, 9vw, 7.5rem)` vertically around one `.wrap`: 80rem max, `clamp(1.25rem, 5vw, 4rem)` gutter. The hero is a 1.2fr / 1fr grid (statement, centred 16rem portrait) with a clamp 2rem to 3rem gap, vertically centred, and tighter vertical padding than other bands. Figures are a four-column grid, hairline-bottomed; the evidence panel below is a 1fr / 1.4fr grid (claim, ledger list). The career ledger, earlier roles and the AI practice ledger share one grid: an 11rem label column, a 2rem gap, a fluid column, rows with hairline dividers (career entries 2rem apart, practice rows 1.5rem, practice capped at 62rem). Education and skills sit in a 1.2fr / 1fr two-column grid on a paper band; The certifications have their own band: a 60ch lead, then three groups, each a 12-column grid with a .75rem gap in which every card spans 4. Career entries put a logo tile and title block in a flex `.head` row (1rem gap); earlier-career rows use an 11rem / 2.5rem / fluid grid; education entries a 3.25rem / fluid grid. Prose is capped at 66ch.
+Every band is `padding: clamp(4rem, 9vw, 7.5rem)` vertically around one `.wrap`: 80rem max, `clamp(1.25rem, 5vw, 4rem)` gutter. The hero is a 1.2fr / 1fr grid (statement, centred 16rem portrait) with a clamp 2rem to 3rem gap, vertically centred, and tighter vertical padding than other bands. Figures are two four-column grids, hairline-bottomed. The career ledger and earlier roles share one grid: an 11rem label column, a 2rem gap, a fluid column, rows with hairline dividers (career entries 2rem apart). The AI cards are a 2-column grid capped at 62rem; the contact band is a two-column grid (intro, link list). Education and skills sit in a 1.2fr / 1fr two-column grid on a paper band; The certifications have their own band: a 60ch lead, then three groups, each a 12-column grid with a .75rem gap in which every card spans 4. Career entries put a logo tile and title block in a flex `.head` row (1rem gap); earlier-career rows use an 11rem / 2.5rem / fluid grid; education entries a 3.25rem / fluid grid. Prose is capped at 66ch.
 
-Breakpoints: at 62rem the header wraps and the nav wraps onto full-width rows under the brand and actions, evidence and two-column bands go single column, figures become 2 by 2, the hero stays two-column (1.35fr / 1fr) with a 13rem portrait, and cards span 6; at 40rem the hero stacks to one column, every card spans the full row, the label column stacks above content, figure hints and the header pill hide and the nav tightens. Anchors scroll smoothly with 4.5rem offset. Print turns every band to black on white, hides header and toggle and expands all evidence panels.
+Breakpoints: at 62rem the nav collapses into the Menu button (without JavaScript it wraps onto rows), two-column bands and the contact band go single column, figures become 2 by 2, the hero stays two-column (1.35fr / 1fr) with a 13rem portrait, and cards span 6; at 40rem the hero stacks to one column, every card spans the full row, the label column stacks above content, figure hints hide and the AI cards stack; the programs table turns into cards below 50rem. Anchors scroll smoothly with 4.5rem offset. Print turns every band to black on white, hides header and toggle and expands the collapsed sections.
 
 ## Elevation & Depth
 
-Flat and tonal everywhere except the certification cards. Depth is band-to-band ground changes, 1px hairlines, and one 3px camel underline that scales in under the selected or hovered figure. The portrait adds a 1px camel outline offset 14px from its frame. Certification cards are one tone lighter than their band and respond to hover with a 2px lift (compact variant), a camel border and one soft offset shadow.
+Flat and tonal everywhere except the certification cards. Depth is band-to-band ground changes, 1px hairlines, and no figure underline. The portrait adds a 1px camel outline offset 14px from its frame. Certification cards are one tone lighter than their band and respond to hover with a 2px lift (compact variant), a camel border and one soft offset shadow.
 
 ### Shadow Vocabulary
 - **Card lift** (`box-shadow: 0 18px 28px -18px rgba(0,0,0,.6)`): certification card hover only; removed in print.
 
 ### Named Rules
-**The Rules-Not-Boxes Rule.** Separation is a hairline or a change of band. The sole exception is the certification card grid, where discrete credentials earn a box; the shadow appears only as a hover response. Career, education, AI and skills stay ruled, never boxed.
+**The Rules-Not-Boxes Rule.** Separation is a hairline or a change of band. Boxes are reserved for discrete, parallel items: certification cards (with a hover shadow), AI cards and education cards (a 12px radius, 1px hairline and a 4% tint, no shadow). Career, skills, contact links and the timeline stay ruled, never boxed.
 
 ## Shapes
 
-Square and ruled, with one soft corner. Round forms are the Email pill (999px), the theme toggle (50%) and the certification type pills (999px); certification cards use a 6px radius. Focus rings are 3px solid accent, 3px offset, 2px radius (ivory on the pill). The portrait is a 4:5 rectangle with a camel hairline outline offset 14px.
+Square and ruled, with one soft corner. Round forms are the hero pills and Menu button (999px), the theme toggle and contact icons (50%) and the certification type pills (999px); certification cards use a 6px radius, AI and education cards 12px. Focus rings are 3px solid accent, 3px offset, 2px radius (ivory on the pill). The portrait is a 4:5 rectangle with a camel hairline outline offset 14px.
 
 ## Components
 
@@ -239,7 +239,7 @@ Square and ruled, with one soft corner. Round forms are the Email pill (999px), 
 Sticky, 4rem min, paper ground (ivory or #16181d, follows theme) with a 1px paper-rule bottom border. Cinzel uppercase name mark (1.05rem, 0.14em) in paper ink left; Nunito Sans 600 nav links in paper soft that darken to paper ink; round theme toggle right (no Email button in the header; email lives in the hero and the contact band). Under 62rem (when JavaScript runs) the links move into a "Menu" pill button (outline, Nunito 700, CSS chevron that flips when open) that opens a full-width panel under the header: Cinzel uppercase links at 1.05rem, 0.12em, ruled between. It closes on link tap, Escape (focus returns to the button), outside tap or growing past 62rem. Without JavaScript the links wrap in rows beneath the header as before.
 
 ### Buttons
-- **Pill CTA ("Email me"):** camel fill, midnight label, Nunito Sans 700, 0.95rem, 999px radius, `.7rem 1.5rem` (compact `.5rem 1.1rem` in the header). Hover fills with paper ink and the label takes paper ground.
+- **Pill CTA (`.pill`):** camel fill, midnight label, Nunito Sans 700, 0.95rem, 999px radius, `.7rem 1.5rem`. It is no longer used in the header or hero (see Hero Actions); kept in the CSS for reuse.
 - **Theme toggle:** 2.4rem circle, 1px paper-rule border, paper-soft outline sun or moon icon; hover brightens both.
 - **Inline links:** band accent, 1px underline at 45% that goes full on hover.
 
@@ -273,6 +273,9 @@ Cocoa band. A figures row (`dl`, three columns on desktop, two on phone) in the 
 ### Life Timeline (signature)
 A paper band (Soft Ivory in light, Midnight Ink in dark, following the theme) titled "The long view"; bars and legend swatches use the foreground colour (ink on ivory, ivory on ink). One row per organisation, in order of first year, with a logo tile and a small role line. A shared 1996 to 2026 axis with gridlines every five years. Three bar styles: solid ink pill for engineering, hatched pill for teaching, outlined pill for program director; rows that mix kinds stack the two bars. Bars are CSS only (`--s` start, `--w` width, `--n` axis length). On phones the track drops under the name and the axis hides.
 
+### Contact Band
+Cocoa band in two columns (stacked under 62rem): the "Get in touch" title and one-line intro at left, a ruled list of five links at right. Each row is a whole-row link: a 2.75rem round icon (stroke 1.6: envelope, LinkedIn, GitHub, ORCID iD, graduation cap for Scholar) in the band accent, a 700 sans label and a soft handle or description beneath. Email is the lead row (camel-tinted icon, the address shown in full). Hover turns the label camel and tints the icon. The copyright and privacy lines sit full width below.
+
 ### Education and Skills
 Education entries are cards (12px radius, 1px band-rule border, 4% foreground tint, 1rem apart) with the organisation logo tile at left: 600 serif title, italic accent institution, sans year, soft description. Skills: definition list, sans 700 accent term, serif description, ruled between.
 
@@ -289,8 +292,8 @@ Education entries are cards (12px radius, 1px band-rule border, 4% foreground ti
 - **Do** honour `prefers-reduced-motion` (all animation and transition disabled).
 
 ### Don't:
-- **Don't** use a sidebar rail, an icon-card grid, or a split hero with a badge row.
-- **Don't** wrap career, education, AI or skills entries in cards, shadows or tinted boxes; cards belong to certifications only.
+- **Don't** use a sidebar rail, an icon-card grid as the page's structure, or a split hero with a badge row.
+- **Don't** wrap career entries, skills or contact links in cards, shadows or tinted boxes; cards belong to certifications, AI items and education entries only.
 - **Don't** set body prose in Nunito Sans or Cinzel, or dates and labels in the serif.
 - **Don't** set small text in raw camel (#ac8054) on ivory; it fails contrast.
 - **Don't** add imagery beyond the portrait, the single-colour vendor marks and the organisation logo tiles; numbers and type are the visuals. Don't put full-colour logos anywhere except white organisation tiles and client marks.
