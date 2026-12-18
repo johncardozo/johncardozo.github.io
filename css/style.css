@@ -271,7 +271,8 @@ footer { margin-top: clamp(3rem, 7vw, 5.5rem); padding-top: 1.5rem; border-top: 
   .hero .wrap { grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: 2rem; }
   .portrait { justify-self: center; width: min(100%, 13rem); }
   .figures { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2.25rem 1.5rem; }
-    .cert { grid-column: span 6; }
+  .two-col { grid-template-columns: 1fr; }
+  .cert { grid-column: span 6; }
   .cert--feature { grid-column: span 12; }
 }
 @media (max-width: 40rem) {
@@ -473,3 +474,8 @@ footer .privacy{margin-top:.4rem;font-size:.8rem}
 .figures--years .num { font-size: clamp(2.2rem, 4.5vw, 3.5rem); }
 .row-label { margin: 0 0 1.5rem; font-family: var(--display); font-weight: 400; font-size: 1rem; letter-spacing: .1em; text-transform: uppercase; color: var(--accent); }
 .figures + .row-label { margin-top: clamp(2.5rem, 5vw, 3.5rem); }
+
+/* languages line with a drawn UK flag */
+.skills .langs { display: grid; gap: .45rem; }
+.lang-en { display: inline-flex; align-items: center; gap: .6rem; }
+.lang-en .flag { width: 1.5rem; height: .75rem; flex: none; border-radius: 2px; box-shadow: 0 0 0 1px var(--rule); }
