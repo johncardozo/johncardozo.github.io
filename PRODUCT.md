@@ -20,7 +20,7 @@ John Cardozo's personal portfolio and online CV. Success: a visitor in either au
 
 ## Positioning
 
-Working in software since 1996 (the page computes the years from that start year; never hard-code the count) joined with academic leadership: senior software engineer (React/Vue/Next.js front end, AI-assisted daily practice) who has also directed university engineering programs, taught 300+ students and advised 10+ theses. Few engineers can truthfully claim both.
+Working in software since 1996 (the page computes the years from that start year; never hard-code the count) joined with academic leadership: senior software engineer (React/Vue/Next.js front end, AI-assisted daily practice) who has also directed university engineering programs, taught about 2,400 students (estimate: 120 courses at around 20 students) and advised 10+ theses. Few engineers can truthfully claim both.
 
 ## Operating Context
 

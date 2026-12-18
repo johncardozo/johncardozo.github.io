@@ -73,12 +73,12 @@
       <nav aria-label="Sections" id="site-nav">
         <ul>
           <li><a href="#impact">Impact</a></li>
-          <li><a href="#ai">AI</a></li>
           <li><a href="#career">Career</a></li>
           <li><a href="#education">Education &amp; skills</a></li>
           <li><a href="#teaching">Teaching</a></li>
           <li><a href="#timeline">Timeline</a></li>
           <li><a href="#certifications">Certifications</a></li>
+          <li><a href="#ai">AI</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
       </nav>
@@ -118,98 +118,51 @@
       <div class="wrap">
         <h2 id="h-impact">The work in numbers</h2>
 
-        <div class="figures" role="tablist" aria-label="Open the evidence behind each number">
-          <button class="figure" role="tab" id="t-years" aria-controls="p-years" aria-selected="true" type="button">
+        <div class="figures">
+          <div class="figure">
             <span class="num" data-years-since="1996" data-to="30" data-suffix="+">30+</span>
             <span class="label">Years building software</span>
             <span class="hint">From a university lab to GoodRx</span>
-          </button>
-          <button class="figure" role="tab" id="t-students" aria-controls="p-students" aria-selected="false" tabindex="-1" type="button">
-            <span class="num" data-to="300" data-suffix="+">300+</span>
+          </div>
+          <div class="figure">
+            <span class="num" data-to="2400" data-prefix="~">~2,400</span>
             <span class="label">Students taught</span>
-            <span class="hint">At Universidad Santo Tomás alone</span>
-          </button>
-          <button class="figure" role="tab" id="t-theses" aria-controls="p-theses" aria-selected="false" tabindex="-1" type="button">
+            <span class="hint">Estimated, across 120 courses</span>
+          </div>
+          <div class="figure">
             <span class="num" data-to="10" data-suffix="+">10+</span>
             <span class="label">Theses advised</span>
             <span class="hint">Undergraduate and master’s</span>
-          </button>
-          <button class="figure" role="tab" id="t-tickets" aria-controls="p-tickets" aria-selected="false" tabindex="-1" type="button">
+          </div>
+          <div class="figure">
             <span class="num" data-to="250" data-prefix="~">~250</span>
             <span class="label">Tickets delivered</span>
             <span class="hint">About 70 net-new features at MSC Cruises</span>
-          </button>
-        </div>
-
-        <div class="evidence" role="tabpanel" id="p-years" tabindex="0" aria-labelledby="t-years">
-          <h3>A career that runs from a university lab to the core team at GoodRx.</h3>
-          <div>
-            <ul>
-              <li><span class="when">1996 – 2005</span>From instructor, developer and webmaster to head of the engineering R&amp;D lab at Fundación Universitaria San Martín, building its academic platform in Delphi.</li>
-              <li><span class="when">2006 – 2011</span>Enterprise .NET for DHL, Aranda Software and PB Informática, then the portals of Publicaciones Semana.</li>
-              <li><span class="when">2013 – 2015</span>Architecture for Colombian government systems, then SENA’s nationwide apprentice platform.</li>
-              <li><span class="when">2015 – 2019</span>Director of software engineering, then of the whole ICT School, at two universities.</li>
-              <li><span class="when">2019 – 2022</span>Full-time professor and researcher in telecommunications engineering.</li>
-              <li><span class="when">2022 – today</span>Senior front-end engineer at EPAM: MSC Cruises, then GoodRx.</li>
-            </ul>
-            <p class="more"><a href="#career">Read the full career</a></p>
           </div>
         </div>
 
-        <div class="evidence" role="tabpanel" id="p-students" tabindex="0" aria-labelledby="t-students">
-          <h3>More than 300 students at Santo Tomás alone, and courses at other institutions since 1999.</h3>
-          <div>
-            <ul>
-              <li><span class="when">2019 – 2022</span>Universidad Santo Tomás, where the 300+ students were taught: cloud solutions architecture, applied programming, Python and AWS.</li>
-              <li><span class="when">2020 – 2022</span>Taught agile methodologies and Scrum in the Master in Project Direction and Management, Santo Tomás.</li>
-              <li><span class="when">2022 – 2023</span>Taught the Full Stack diplomas at CESA: JavaScript, React, Node.js, Angular, React Native, AWS.</li>
-              <li><span class="when">2023</span>Taught the front-end diploma at Universidad Distrital (Atenea): HTML, CSS, Sass, TypeScript, React, Angular, Storybook.</li>
-              <li><span class="when">2020</span>Taught advanced software development techniques in the Master’s in Systems Engineering, Politécnico Grancolombiano.</li>
-              <li><span class="when">2007 – 2009</span>Taught programming, databases, software engineering and mobile development at Universidad de La Sabana.</li>
-              <li><span class="when">1999 – 2011</span>Taught programming, object-oriented programming, databases and enterprise architecture at Fundación Universitaria San Martín.</li>
-            </ul>
+        <div class="figures figures--years">
+          <div class="figure">
+            <span class="num" data-to="11">11</span>
+            <span class="label">Universities taught at or led</span>
+            <span class="hint">Counting each Santo Tomás campus</span>
+          </div>
+          <div class="figure">
+            <span class="num" data-to="120">120</span>
+            <span class="label">Courses taught</span>
+            <span class="hint">Across 18 programs</span>
+          </div>
+          <div class="figure">
+            <span class="num" data-to="24">24</span>
+            <span class="label">Organizations</span>
+            <span class="hint">Engineering and teaching since 1996</span>
+          </div>
+          <div class="figure">
+            <span class="num" data-to="15">15</span>
+            <span class="label">Certifications and training</span>
+            <span class="hint">AI, cloud, agile and data</span>
           </div>
         </div>
-
-        <div class="evidence" role="tabpanel" id="p-theses" tabindex="0" aria-labelledby="t-theses">
-          <h3>Students guided from architecture to deployment, and the research behind it.</h3>
-          <div>
-            <ul>
-              <li>Advised more than ten undergraduate and master’s software theses.</li>
-              <li>Technical lead on two of them, with hands-on code in React, Next.js and GraphQL.</li>
-              <li>Architected a bike-share and parking system with IoT locks, built with a student team: Next.js and React, AWS Lambda and DynamoDB, a GraphQL API.</li>
-              <li>Built the faculty’s internal information systems, and coordinated internships with local technology companies.</li>
-            </ul>
-            <p class="more"><a href="https://orcid.org/0000-0002-8096-9887" rel="me noopener">ORCID</a><a href="https://scholar.google.com/citations?user=i2v1zTAAAAAJ" rel="me noopener">Google Scholar</a><a href="https://scienti.minciencias.gov.co/cvlac/visualizador/generarCurriculoCv.do?cod_rh=0001450469" rel="me noopener">CvLAC</a></p>
-          </div>
-        </div>
-
-        <div class="evidence" role="tabpanel" id="p-tickets" tabindex="0" aria-labelledby="t-tickets">
-          <h3>Nearly four years of steady delivery on a high-traffic booking platform.</h3>
-          <div>
-            <ul>
-              <li>About 250 tickets on the msccruises.com B2C platform (Sitecore CMS and Vue.js), roughly 70 of them net-new features.</li>
-              <li>A reusable component library in Storybook, so teams could build and test in isolation.</li>
-              <li>React and Next.js components in TypeScript against the backend team’s GraphQL API.</li>
-              <li>Architectural improvements proposed with business analysts and client stakeholders.</li>
-            </ul>
-            <p class="more"><a href="#career">Read the full role</a></p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="band band--paper" id="ai" aria-labelledby="h-ai">
-      <div class="wrap">
-        <h2 id="h-ai">Engineering with AI</h2>
-        <p class="lead">AI is not a side experiment for me. Claude is part of how I plan, build, review and ship software every working day, on the production platforms I work on at MSC Cruises and GoodRx.</p>
-        <ul class="practice">
-          <li><span class="when">Claude Code</span><div><strong>Agentic coding in daily production work.</strong><p>Implementation, refactoring, debugging and code review, with Claude Code working inside real repositories alongside me.</p></div></li>
-          <li><span class="when">Claude Design</span><div><strong>Faster design exploration.</strong><p>Using Claude Design to explore and iterate on interface ideas before they become components.</p></div></li>
-          <li><span class="when">Across the SDLC</span><div><strong>AI at every stage of delivery.</strong><p>From turning requirements into backlog items, through planning, implementation and testing, to documentation and review.</p></div></li>
-          <li><span class="when">Agents and MCP</span><div><strong>Agents and Model Context Protocol.</strong><p>Working with agents and MCP integrations so that AI tools can reach the context and systems a real engineering task depends on.</p></div></li>
-        </ul>
-        <p class="more"><a href="#certifications">See the AI certifications</a></p>
       </div>
     </section>
 
@@ -613,6 +566,36 @@
               </div>
             </li>
         </ul>
+      </div>
+    </section>
+
+    <section class="band band--paper" id="ai" aria-labelledby="h-ai">
+      <div class="wrap">
+        <h2 id="h-ai">Engineering with AI</h2>
+        <p class="lead">AI is not a side experiment for me. Claude is part of how I plan, build, review and ship software every working day, on the production platforms I work on at MSC Cruises and GoodRx.</p>
+        <div class="ai-cards">
+          <article class="ai-card">
+            <h3><svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg>Claude Code</h3>
+            <p class="ai-title">Agentic coding in daily production work.</p>
+            <p>Implementation, refactoring, debugging and code review, with Claude Code working inside real repositories alongside me.</p>
+          </article>
+          <article class="ai-card">
+            <h3><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><path d="M2 2l7.586 7.586"/><circle cx="11" cy="11" r="2"/></svg>Claude Design</h3>
+            <p class="ai-title">Faster design exploration.</p>
+            <p>Using Claude Design to explore and iterate on interface ideas before they become components.</p>
+          </article>
+          <article class="ai-card">
+            <h3><svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="23 4 23 10 17 10"/><polyline points="1 20 1 14 7 14"/><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"/></svg>Across the SDLC</h3>
+            <p class="ai-title">AI at every stage of delivery.</p>
+            <p>From turning requirements into backlog items, through planning, implementation and testing, to documentation and review.</p>
+          </article>
+          <article class="ai-card">
+            <h3><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>Agents and MCP</h3>
+            <p class="ai-title">Agents and Model Context Protocol.</p>
+            <p>Working with agents and MCP integrations so that AI tools can reach the context and systems a real engineering task depends on.</p>
+          </article>
+        </div>
+        <p class="more"><a href="#certifications">See the AI certifications</a></p>
       </div>
     </section>
 

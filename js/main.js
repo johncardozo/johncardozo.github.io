@@ -49,30 +49,6 @@
   var y = document.getElementById("year");
   if (y) y.textContent = new Date().getFullYear();
 
-  // Figures: each number opens the evidence behind it.
-  var tabs = [].slice.call(document.querySelectorAll('.figure[role="tab"]'));
-  var show = function (tab, focus) {
-    tabs.forEach(function (t) {
-      var on = t === tab;
-      t.setAttribute("aria-selected", String(on));
-      t.tabIndex = on ? 0 : -1;
-      document.getElementById(t.getAttribute("aria-controls")).hidden = !on;
-    });
-    if (focus) tab.focus();
-  };
-  if (tabs.length) show(tabs[0], false);
-  tabs.forEach(function (t, i) {
-    t.addEventListener("click", function () { show(t, false); });
-    t.addEventListener("keydown", function (e) {
-      var n = null;
-      if (e.key === "ArrowRight") n = tabs[(i + 1) % tabs.length];
-      else if (e.key === "ArrowLeft") n = tabs[(i + tabs.length - 1) % tabs.length];
-      else if (e.key === "Home") n = tabs[0];
-      else if (e.key === "End") n = tabs[tabs.length - 1];
-      if (n) { e.preventDefault(); show(n, true); }
-    });
-  });
-
   // The one authored moment: the figures count up when the band scrolls into view.
   var nums = [].slice.call(document.querySelectorAll(".num[data-to]"));
   var reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -82,7 +58,7 @@
       var step = function (t) {
         if (t0 === null) t0 = t;
         var p = Math.min((t - t0) / dur, 1), e = 1 - Math.pow(1 - p, 4);
-        el.textContent = pre + Math.round(to * e) + suf;
+        el.textContent = pre + Math.round(to * e).toLocaleString("en-US") + suf;
         if (p < 1) requestAnimationFrame(step);
       };
       el.textContent = pre + "0" + suf;

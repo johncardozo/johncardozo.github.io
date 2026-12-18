@@ -148,7 +148,7 @@ components:
 
 **Creative North Star: "The Figures Ledger"**
 
-The numbers are the structure. The page is a stack of full-bleed bands, paper hero, cocoa figures, paper AI, deep career, paper education, midnight certifications and cocoa contact, and a row of four giant camel numerals (30+ years, computed from 1996 by script; 300+ students, 10+ theses, ~250 tickets) sits near its head; each numeral is a tab that opens the evidence behind it. An "Engineering with AI" band states the daily AI practice as a lead sentence over a four-row ledger, a hanging-label ledger carries the career on the slightly deeper "deep" band, and a paper band holds education and skills. A midnight "cert" band then lays the certifications out as a grid of cards, the one place the system uses boxes. Typography and numbers carry every image-like job; the only picture is one portrait in a hairline camel frame, plus single-colour vendor marks inside the certification cards and small white organisation logo tiles on career and education rows.
+The numbers are the structure. The page is a stack of full-bleed bands, paper hero, cocoa figures, paper AI, deep career, paper education, midnight certifications and cocoa contact, and a row of four giant camel numerals (30+ years, computed from 1996 by script; ~2,400 students (estimated), 10+ theses, ~250 tickets) sits near its head; each numeral is a tab that opens the evidence behind it. An "Engineering with AI" band states the daily AI practice as a lead sentence over a four-row ledger, a hanging-label ledger carries the career on the slightly deeper "deep" band, and a paper band holds education and skills. A midnight "cert" band then lays the certifications out as a grid of cards, the one place the system uses boxes. Typography and numbers carry every image-like job; the only picture is one portrait in a hairline camel frame, plus single-colour vendor marks inside the certification cards and small white organisation logo tiles on career and education rows.
 
 The personality is calm, literate and exact: readability first, elegance from proportion and a stately inscriptional display face, professionalism from consistency. Bands change ground, never form: every band shares one 80rem wrap, one gutter, one hairline vocabulary. Motion is a one-second upward "rise" on the hero, a camel underline that scales in under a figure, and colour transitions on interaction.
 
@@ -244,13 +244,13 @@ Sticky, 4rem min, paper ground (ivory or #16181d, follows theme) with a 1px pape
 - **Inline links:** band accent, 1px underline at 45% that goes full on hover.
 
 ### Figures (signature)
-Four buttons with `role="tab"`: giant Cinzel numeral in the band's `--big` (camel on night, camel tint on cocoa, camel text on ivory), then a 600 label and a soft hint, closed by a hairline that a 3px camel underline overlays on hover or `aria-selected`. The panel beneath (`.evidence`) rises in: a serif claim at left, a ruled list with accent dates at right, and links.
+Two rows of four static figures (no interaction). Each is a giant Cinzel numeral in the band's `--big` (camel tint on cocoa), then a 600 label and a soft hint, closed by a hairline. Row one is the headline set (years, students, theses, tickets) at up to 4.75rem. Row two, "the work through the years" (universities, courses, organizations, certifications), uses the same component at up to 3.5rem. Both rows count up once when the band scrolls into view (reduced motion shows final values). Two columns under 62rem; the hints are hidden under 40rem.
 
 ### Career Ledger
 Date in the 11rem hanging column (sans, soft ink, tabular figures); title (600 serif), italic accent organisation line, bullets with accent markers at 66ch, sans tags line. A hairline closes each row; earlier roles use the same grid with a compact one-line form.
 
-### Engineering with AI Ledger
-A lead statement (serif 500, 38ch) over four ruled rows on the 11rem column: a Cinzel capital label in the accent colour (Claude Code, Claude Design, Across the SDLC, Agents and MCP), then a 1.2rem 600 serif heading and a soft 66ch paragraph. Hairline above every row and below the last; a sans link to the certifications closes it.
+### AI Cards
+A 2-column grid of four cards (one column under 40rem), max 62rem wide: Claude Code, Claude Design, Across the SDLC, Agents and MCP. Each card has a 12px radius, 1px band-rule border and a 4% foreground tint. Header row: a 1.5rem stroke icon (terminal, pen, cycle, network; same 1.6 stroke family as the other icons) beside the label in Cinzel caps at 1rem in the band accent. Then a 1.15rem 600 serif title and a soft description. The section sits just before Get in touch, after Certifications.
 
 ### Portrait
 4:5 frame, 16rem wide (13rem under 62rem), on cocoa backing, image top-cropped at 50% 18%, 1px camel outline offset 14px; Cinzel caption name beneath in band ink. Provenance: assets/img/portrait.webp (sidecar portrait.webp.json) is the user-supplied portrait (AI used only for the background, per the user); og.jpg is a 1200x630 screenshot of the hero, used with the summary_large_image card.
