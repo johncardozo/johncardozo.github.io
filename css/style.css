@@ -470,6 +470,6 @@ footer .privacy{margin-top:.4rem;font-size:.8rem}
 @media (max-width: 40rem) { .ai-cards { grid-template-columns: 1fr; } }
 
 /* second row of numbers: the work through the years */
-.figures--years { margin-top: clamp(2.5rem, 5vw, 3.5rem); }
 .figures--years .num { font-size: clamp(2.2rem, 4.5vw, 3.5rem); }
-@media (max-width: 62rem) { .figures--years { margin-top: 2.25rem; } }
+.row-label { margin: 0 0 1.5rem; font-family: var(--display); font-weight: 400; font-size: 1rem; letter-spacing: .1em; text-transform: uppercase; color: var(--accent); }
+.figures + .row-label { margin-top: clamp(2.5rem, 5vw, 3.5rem); }

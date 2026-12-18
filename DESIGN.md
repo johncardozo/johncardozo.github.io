@@ -244,7 +244,7 @@ Sticky, 4rem min, paper ground (ivory or #16181d, follows theme) with a 1px pape
 - **Inline links:** band accent, 1px underline at 45% that goes full on hover.
 
 ### Figures (signature)
-Two rows of four static figures (no interaction). Each is a giant Cinzel numeral in the band's `--big` (camel tint on cocoa), then a 600 label and a soft hint, closed by a hairline. Row one is the headline set (years, students, theses, tickets) at up to 4.75rem. Row two, "the work through the years" (universities, courses, organizations, certifications), uses the same component at up to 3.5rem. Both rows count up once when the band scrolls into view (reduced motion shows final values). Two columns under 62rem; the hints are hidden under 40rem.
+Two rows of four static figures (no interaction). Each is a giant Cinzel numeral in the band's `--big` (camel tint on cocoa), then a 600 label and a soft hint, closed by a hairline. Each row has a small Cinzel caps label. "Software development" (years building software, organizations engineered for, tickets delivered, AI and agents credentials) runs at up to 4.75rem. "Teaching" (universities, courses, students, theses) uses the same component at up to 3.5rem. Both rows count up once when the band scrolls into view (reduced motion shows final values). Two columns under 62rem; the hints are hidden under 40rem.
 
 ### Career Ledger
 Date in the 11rem hanging column (sans, soft ink, tabular figures); title (600 serif), italic accent organisation line, bullets with accent markers at 66ch, sans tags line. A hairline closes each row; earlier roles use the same grid with a compact one-line form.
