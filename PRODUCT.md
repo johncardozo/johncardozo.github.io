@@ -73,7 +73,7 @@ WCAG AA contrast minimum in both themes (raw camel #AC8054 is 3.1:1 on ivory, so
 ## Facts confirmed by the user (2026-12-18)
 
 - Teaching numbers: 120 courses (counted from the user's teaching table; an unnumbered subject counts as one course), about 20 students per course, so ~2,400 students (always labelled as an estimate); 11 universities (each Santo Tomás campus counts, plus UCompensar where the user was program director); first teaching job 1996 (Digital Portfolio). Program director years: UCompensar Nov 2015 to Oct 2017, Politécnico Oct 2017 to Jan 2019. Director roles count toward institutions and the timeline, not the course totals.
-- Assumption not yet confirmed: the "Santo Tomás - Atenea" AWS course is shown under the Bogotá campus.
+- Atenea (Bogotá's district higher-education agency, agenciaatenea.gov.co) is a client project, not a campus or a university: the AWS Cloud Foundations courses were a Santo Tomás teaching project for Atenea, and the "All to the U" diploma was a Universidad Distrital project for Atenea (user-confirmed 2026-12-18). The Santo Tomás one is counted under Santo Tomás Bogotá, the user having given no other campus; Atenea is not counted as an institution.
 - Logos for defunct employers (Digital Portfolio, Márquez y Trivín, Orion, Boink, Red de Solidaridad, Silex, PB Informática) do not exist; they stay as lettered tiles by the user's decision.
 - The three AWS Academy credentials have Credly links (Certified Educator, Educator, Accredited Educator); the Educator card has no dates yet.
 - Social card (og.jpg): name, title and portrait on the dark ground, no other elements.
