@@ -66,7 +66,7 @@ WCAG AA contrast minimum in both themes (raw camel #AC8054 is 3.1:1 on ivory, so
 ## Career facts confirmed by the user (2026-12-17)
 
 - Studies began 1994, first job 1996, degree (Systems Engineer, Fundación Universitaria San Martín) 2000. Career starts 1996; "Earlier career" lists every role from the user's own CV, including the 1996-2001 webmaster, developer and instructor jobs.
-- AWS Academy Educator: Jul 2020 - Jun 2024; AWS Academy Accredited Educator: 2019 - 2022; AWS Certified Cloud Practitioner: 2020 - 2023 (all expired).
+- AWS Academy Educator: Jul 2020 - Jul 2024 (issued Jul 14, 2020, expired Jul 1, 2024, per Credly); AWS Academy Accredited Educator: Mar 2019 - Jun 2022 (issued Mar 14, 2019, expired Jun 20, 2022, per Credly); AWS Certified Cloud Practitioner: 2020 - 2023 (all expired). AWS Academy Certified Educator: Jul 2020 - Feb 2023 (issued Jul 14, 2020, expired Feb 25, 2023, per Credly).
 - No phone number on the site, by the user's decision, even though the CV contains one.
 
 ## Facts confirmed by the user (2026-12-18)
@@ -74,7 +74,7 @@ WCAG AA contrast minimum in both themes (raw camel #AC8054 is 3.1:1 on ivory, so
 - Teaching numbers: 120 courses (counted from the user's teaching table; an unnumbered subject counts as one course), about 20 students per course, so ~2,400 students (always labelled as an estimate); 11 universities (each Santo Tomás campus counts, plus UCompensar where the user was program director); first teaching job 1996 (Digital Portfolio). Program director years: UCompensar Nov 2015 to Oct 2017, Politécnico Oct 2017 to Jan 2019. Director roles count toward institutions and the timeline, not the course totals.
 - Atenea (Bogotá's district higher-education agency, agenciaatenea.gov.co) is a client project, not a campus or a university: the AWS Cloud Foundations courses were a Santo Tomás teaching project for Atenea, and the "All to the U" diploma was a Universidad Distrital project for Atenea (user-confirmed 2026-12-18). The Santo Tomás one is counted under Santo Tomás Bogotá, the user having given no other campus; Atenea is not counted as an institution.
 - Logos for defunct employers (Digital Portfolio, Márquez y Trivín, Orion, Boink, Red de Solidaridad, Silex, PB Informática) do not exist; they stay as lettered tiles by the user's decision.
-- The three AWS Academy credentials have Credly links (Certified Educator, Educator, Accredited Educator); the Educator card has no dates yet.
+- The three AWS Academy credentials have Credly links (Certified Educator, Educator, Accredited Educator); all three now carry their Credly dates.
 - Social card (og.jpg): name, title and portrait on the dark ground, no other elements.
 - Photo caption: "Senior Full Stack Engineer & Software Architect, Technical Leader, AI & Cloud, Mentor & Educator".
 - The "Scienti (CvLAC)" link was dropped with the clickable-numbers panels (decided by restructuring); ORCID and Scholar remain.
